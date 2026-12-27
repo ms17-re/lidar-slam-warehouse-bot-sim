@@ -1,38 +1,33 @@
-# Supported Linux setup
+# Setup
 
-Target: Ubuntu 24.04 LTS amd64, ROS 2 Jazzy, Gazebo Harmonic / gz-sim major 8. Use the ROS repository's Gazebo vendor packages via `ros-jazzy-ros-gz`; do not add a competing Gazebo release repository. The official [Gazebo compatibility table](https://gazebosim.org/docs/harmonic/ros_installation/) and [Nav2 Jazzy setup guide](https://docs.nav2.org/jazzy/configuration_and_development/first_time_robot_setup_guide/gazebo/) support this combination. [ROS installation instructions](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html) provide current repository/key setup commands. That ROS page was access-blocked in the build session; follow it directly on the target rather than using a copied, potentially obsolete key-install command.
+This project targets **Ubuntu 24.04 amd64, ROS 2 Jazzy and Gazebo Harmonic (gz-sim 8)**. This is a supported combination in [Gazebo's compatibility guide](https://gazebosim.org/docs/harmonic/ros_installation/). Use the ROS-provided Gazebo packages through `ros-jazzy-ros-gz`.
 
-The host is Windows NT 10.0.26300. Its older `Ubuntu` WSL2 distribution reports Ubuntu 26.04.1; it was left unchanged. A separate `Ubuntu-24.04` distribution is now installed and reports Ubuntu 24.04.5. The project dependencies were installed there on 2026-12-26 using the official ROS apt-source package (1.3.0~noble), and the project built successfully. Do not install Jazzy Ubuntu 24.04 packages into the older distribution.
+## Linux environment
 
-The tested host graphics path is `LIBGL_ALWAYS_SOFTWARE=1` (Mesa llvmpipe). A diagnostic `GALLIUM_DRIVER=d3d12 glxinfo -B` reported Intel Arc acceleration, but Gazebo then failed with a D3D12 device-removal/GLX error. Software rendering completed a short official Nav2 goal and the stationary warehouse smoke check. This is functional validation, not a laptop performance benchmark; CPU rendering may be slower. See [validation](VALIDATION.md) for the RViz shutdown/display caveats. No Windows GPU driver or global graphics setting was changed.
+Use native Ubuntu 24.04 or an Ubuntu 24.04 WSL2 distribution with WSLg. For Windows, follow Microsoft's [WSL installation](https://learn.microsoft.com/en-us/windows/wsl/install) and [GUI application](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps) guides. The supplied `.cmd` launchers expect a distribution named `Ubuntu-24.04`.
 
-For this existing installation, the project was built in the original folder under `/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM`; source edits and build artifacts stay in that project. Double-click `start_mapping.cmd` on Windows for mapping, or run `LIBGL_ALWAYS_SOFTWARE=1 bash scripts/start_mapping.sh` from its root in Ubuntu-24.04. The launcher creates a fresh timestamped artifact directory automatically and records it in `artifacts/latest_mapping_session.txt`. An optional explicit directory is also accepted and will be protected against overwriting an earlier robot SDF. While mapping runs, `bash scripts/save_map_checkpoint.sh` saves a distinct occupancy-grid checkpoint; this does not save a resumable SLAM pose graph.
+Run the remaining commands inside Ubuntu. On WSL, keeping the checkout in the Linux filesystem avoids building and recording bags across the Windows filesystem mount.
 
-Practical choices:
-
-* Prefer native Ubuntu 24.04 (a dedicated machine or a separately installed Linux environment) for predictable Gazebo graphics.
-* On Windows, install a **separate Ubuntu 24.04 WSL2 distribution** with WSLg, following [Microsoft's WSL installation guide](https://learn.microsoft.com/en-us/windows/wsl/install) and [Linux GUI app guidance](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps). In an administrator PowerShell, `wsl --list --online` identifies available distributions; if `Ubuntu-24.04` is listed, `wsl --install -d Ubuntu-24.04` installs it. This project has not installed or modified any distribution. Update your Windows GPU driver with WSL support and verify an OpenGL GUI application before Gazebo. WSLg usability is a host-dependent integration check, not guaranteed here.
-
-For a fresh machine, complete the official ROS Jazzy apt-repository setup and install `ros-jazzy-desktop`. The reproducible dependency script is `scripts/install_dependencies.sh` (requires root, guards Ubuntu 24.04); it follows the [official documentation source](https://github.com/ros2/ros2_documentation/blob/jazzy/source/Installation/_Apt-Repositories.rst). The equivalent additional dependencies are:
+## Install and build
 
 ```bash
-source /opt/ros/jazzy/setup.bash
 sudo apt update
-sudo apt install ros-jazzy-navigation2 ros-jazzy-nav2-bringup \
-  ros-jazzy-nav2-minimal-tb3-sim ros-jazzy-slam-toolbox \
-  ros-jazzy-ros-gz ros-jazzy-ros-gz-interfaces ros-jazzy-xacro \
-  ros-jazzy-teleop-twist-keyboard ros-jazzy-rosbag2 \
-  python3-colcon-common-extensions python3-rosdep python3-yaml \
-  python3-matplotlib python3-pytest
+sudo apt install git
+
+git clone https://github.com/ms17-re/lidar-slam-warehouse-bot-sim.git
+cd lidar-slam-warehouse-bot-sim
+sudo bash scripts/install_dependencies.sh
+source /opt/ros/jazzy/setup.bash
 ```
 
-Copy **only this project folder** into a Linux filesystem workspace such as `~/warehouse_benchmark` for better WSL build/bag I/O. The project folder itself is the colcon workspace (contains `src/`). No sibling robotics project is needed. In that root:
+The installer checks for Ubuntu 24.04 and installs the ROS repository configuration, ROS desktop, Nav2, the TurtleBot3 simulation, SLAM Toolbox, ROS-Gazebo bridges, and Python analysis tools including Matplotlib, SciPy and Pillow. For manual ROS installation, use the [official Jazzy instructions](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html).
+
+If rosdep has not been configured on this machine, run `sudo rosdep init` once. Then build and check the project:
 
 ```bash
-# If rosdep is not initialized yet, run sudo rosdep init once.
 rosdep update
 rosdep install --from-paths src --ignore-src -r -y --rosdistro jazzy
-colcon build --symlink-install
+colcon build --base-paths src --packages-select warehouse_benchmark --symlink-install
 source install/setup.bash
 python3 scripts/check_project.py
 python3 -B -m unittest discover -s tests -v
@@ -40,8 +35,39 @@ ros2 pkg prefix nav2_minimal_tb3_sim
 gz sim --versions
 ```
 
-Use the system Python with ROS apt packages, not an isolated pip environment that hides `rclpy`. If Python packaging fails, inspect the apt/ROS environment before adding pip dependencies. Optional ROS lint packages are not needed for the portable tests.
+Each new ROS terminal needs both environment files sourced:
 
-Start with the **unmodified official Nav2 example** in the README and complete its acceptance checklist before warehouse integration. Plan for a modest desktop with around 8 GB RAM and accelerated graphics; this is a design budget, not a measured minimum. The world has seven fixed boxes plus up to six crates, no warehouse mesh downloads, no camera sensor, a 360-ray 5 Hz LiDAR inherited from the model and a 250 Hz physics step. Use no GUI/RViz during automated trials. Record actual real-time factor and resource use when validating the laptop budget.
+```bash
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
+```
 
-After a successful installation, keep the run's `packages.lock.tsv` with its results. For stronger long-term reproducibility retain an Ubuntu image or apt package snapshot, since ordinary apt repositories can stop offering older patch versions. Never describe a package list alone as a complete restorable OS image.
+Use Ubuntu's system Python with the ROS apt packages. An isolated Python environment can hide ROS modules such as `rclpy`.
+
+## Graphics
+
+Software OpenGL was the working rendering path on the tested WSL host:
+
+```bash
+export LIBGL_ALWAYS_SOFTWARE=1
+```
+
+Apply it in terminals launching Gazebo, RViz or experiments on that setup. The Windows launchers and benchmark helper already configure software rendering. The tested D3D12 override failed; details are retained in [validation](VALIDATION.md). Performance and graphics compatibility on other hosts require their own checks.
+
+## Check the upstream example
+
+Before running warehouse experiments, confirm the installed stack with the [official Nav2 Jazzy example](https://docs.nav2.org/jazzy/getting_started/quickstart/quickstart/):
+
+```bash
+ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False
+```
+
+In RViz, use **2D Pose Estimate** to initialize the robot at its location in the example world. Wait for navigation to become active, then send a nearby goal. This example uses its own world and map. Stop it with Ctrl+C before launching the warehouse.
+
+Continue with the [mapping and navigation guide](RUNNING.md), or use the benchmark commands in the [README](../README.md). The registered warehouse occupancy map is included, so remapping is optional.
+
+## Reproducibility
+
+Keep each run's `manifest.json`, `packages.lock.tsv`, configuration, logs and recordings together. They document the installed versions used for that run; they do not constitute a complete restorable operating-system image. Raw `artifacts/` recordings are excluded from Git and need a separate backup.
+
+A minimum hardware specification and real-time simulation performance have not been established. Automated trials hide Gazebo/RViz windows, but the simulated LiDAR still requires a rendering context.
