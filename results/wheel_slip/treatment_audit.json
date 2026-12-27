@@ -1,0 +1,278 @@
+{
+  "passed": true,
+  "trials": [
+    {
+      "condition": "baseline",
+      "seed": 11,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "baseline",
+      "seed": 22,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "baseline",
+      "seed": 33,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "baseline",
+      "seed": 44,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "baseline",
+      "seed": 55,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu005",
+      "seed": 11,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu005",
+      "seed": 22,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu005",
+      "seed": 33,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu005",
+      "seed": 44,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu005",
+      "seed": 55,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu001",
+      "seed": 11,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu001",
+      "seed": 22,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu001",
+      "seed": 33,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu001",
+      "seed": 44,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    },
+    {
+      "condition": "traction_mu001",
+      "seed": 55,
+      "checks": {
+        "launch_matches_treatment": true,
+        "wheel_coefficients_match": true,
+        "all_other_robot_fields_unchanged": true,
+        "warehouse.sdf_unchanged": true,
+        "nav2.yaml_unchanged": true,
+        "bridge.yaml_unchanged": true
+      },
+      "passed": true
+    }
+  ],
+  "script_sha256": "3584cef4291cdd605516e70be702d2b74a4548302a8956037079737258acd2ce",
+  "inputs_sha256": {
+    "baseline_seed11/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "baseline_seed11/generated/launch_config.json": "a177a71da4ab584456418b93bfc22fc44571d699550d1e780ed7dcc88156ec44",
+    "baseline_seed11/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "baseline_seed11/generated/robot.sdf": "c7698bab9a4da2ea8be73482c96d8df47c554d7ae74ac77ffcd289d15773d621",
+    "baseline_seed11/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "baseline_seed22/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "baseline_seed22/generated/launch_config.json": "d82cb9a8b91569ee5e8681d249ec93f9ec816608095251edd5d71e7a70393723",
+    "baseline_seed22/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "baseline_seed22/generated/robot.sdf": "c7698bab9a4da2ea8be73482c96d8df47c554d7ae74ac77ffcd289d15773d621",
+    "baseline_seed22/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "baseline_seed33/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "baseline_seed33/generated/launch_config.json": "9647bf9cb5781d9d6237aa2f18edf3cb6df41af194e49e7930ec3882c7162ab0",
+    "baseline_seed33/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "baseline_seed33/generated/robot.sdf": "c7698bab9a4da2ea8be73482c96d8df47c554d7ae74ac77ffcd289d15773d621",
+    "baseline_seed33/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "baseline_seed44/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "baseline_seed44/generated/launch_config.json": "27913fdfd6329ca8013ed3e0da89624d574053424661a0efd6b964cd88ccffc0",
+    "baseline_seed44/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "baseline_seed44/generated/robot.sdf": "c7698bab9a4da2ea8be73482c96d8df47c554d7ae74ac77ffcd289d15773d621",
+    "baseline_seed44/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "baseline_seed55/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "baseline_seed55/generated/launch_config.json": "bba5b7e5605a9a09aebe88517f2142c84f1078099489215d12c9edddd8b7c1cf",
+    "baseline_seed55/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "baseline_seed55/generated/robot.sdf": "c7698bab9a4da2ea8be73482c96d8df47c554d7ae74ac77ffcd289d15773d621",
+    "baseline_seed55/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu005_seed11/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu005_seed11/generated/launch_config.json": "bd742dad9bb7c7a3b4a981bf0879ce7cf371e42da611443b3e8510a4182acf67",
+    "traction_mu005_seed11/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu005_seed11/generated/robot.sdf": "ef09e6b7000804defac72b46981bbd7e8d3a0fd366957af8eca6b2ad8db79a6f",
+    "traction_mu005_seed11/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu005_seed22/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu005_seed22/generated/launch_config.json": "2c6c9a1531ae91bc59a696359f8edcf5ba63ff0ea5dab0ad6e129e3e371e1513",
+    "traction_mu005_seed22/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu005_seed22/generated/robot.sdf": "ef09e6b7000804defac72b46981bbd7e8d3a0fd366957af8eca6b2ad8db79a6f",
+    "traction_mu005_seed22/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu005_seed33/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu005_seed33/generated/launch_config.json": "852e6dec1651c672ed005811506b220454d74548ecf49fb24b21aa6dd7833dcb",
+    "traction_mu005_seed33/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu005_seed33/generated/robot.sdf": "ef09e6b7000804defac72b46981bbd7e8d3a0fd366957af8eca6b2ad8db79a6f",
+    "traction_mu005_seed33/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu005_seed44/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu005_seed44/generated/launch_config.json": "5af4d93846c30e065be2ec93273087b32e7962059b3ca423fd1cf22280d0524e",
+    "traction_mu005_seed44/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu005_seed44/generated/robot.sdf": "ef09e6b7000804defac72b46981bbd7e8d3a0fd366957af8eca6b2ad8db79a6f",
+    "traction_mu005_seed44/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu005_seed55/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu005_seed55/generated/launch_config.json": "99296e3f159825c3b226da3bd52f4bbc4d223e0dd1d15f0b1c03511aa022babf",
+    "traction_mu005_seed55/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu005_seed55/generated/robot.sdf": "ef09e6b7000804defac72b46981bbd7e8d3a0fd366957af8eca6b2ad8db79a6f",
+    "traction_mu005_seed55/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu001_seed11/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu001_seed11/generated/launch_config.json": "f537aad41e91c461dee232b4b8889e64fdd79424c09eaf4cd759f65541aead23",
+    "traction_mu001_seed11/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu001_seed11/generated/robot.sdf": "c68b357d378e9559d2df83edf92fc4b04cf947eada6a63f798702b90331b57fa",
+    "traction_mu001_seed11/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu001_seed22/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu001_seed22/generated/launch_config.json": "462e65540e48e3055e1f7705c157815bcbb32eaf169f5fe77915d6048f144662",
+    "traction_mu001_seed22/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu001_seed22/generated/robot.sdf": "c68b357d378e9559d2df83edf92fc4b04cf947eada6a63f798702b90331b57fa",
+    "traction_mu001_seed22/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu001_seed33/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu001_seed33/generated/launch_config.json": "ec27736aa67202c4f93b4fa525d336bc31eaf39d6c4c1123b138b2b937a9a74e",
+    "traction_mu001_seed33/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu001_seed33/generated/robot.sdf": "c68b357d378e9559d2df83edf92fc4b04cf947eada6a63f798702b90331b57fa",
+    "traction_mu001_seed33/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu001_seed44/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu001_seed44/generated/launch_config.json": "b525c4b8b6d7b00d9a93a76084d6b4dc432bd084445081ed297c149aac479731",
+    "traction_mu001_seed44/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu001_seed44/generated/robot.sdf": "c68b357d378e9559d2df83edf92fc4b04cf947eada6a63f798702b90331b57fa",
+    "traction_mu001_seed44/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "traction_mu001_seed55/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "traction_mu001_seed55/generated/launch_config.json": "2c44070d519bbd1d672fbcbe5c683a3096526de01a4b2e052b46de6cce320108",
+    "traction_mu001_seed55/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "traction_mu001_seed55/generated/robot.sdf": "c68b357d378e9559d2df83edf92fc4b04cf947eada6a63f798702b90331b57fa",
+    "traction_mu001_seed55/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7"
+  }
+}

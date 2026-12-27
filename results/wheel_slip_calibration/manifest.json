@@ -1,0 +1,27 @@
+{
+  "input_sha256": {
+    "artifacts/slip_probe_nominal_001/probe.csv": "adb7cb42df0d9b487fc297798e6003705dabaf46043c94363dcbddda16fc7ea6",
+    "artifacts/slip_probe_nominal_001/calibration.json": "e1f5900b8c08ac43253d6036792fdb650dcb4b75572e390607610af33de9478a",
+    "artifacts/slip_probe_nominal_001/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "artifacts/slip_probe_nominal_001/generated/launch_config.json": "3ddc49df0d1976b241b9cd57ab4dd657fd05db1170e71cafdcbbec88b24933fb",
+    "artifacts/slip_probe_nominal_001/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "artifacts/slip_probe_nominal_001/generated/robot.sdf": "c7698bab9a4da2ea8be73482c96d8df47c554d7ae74ac77ffcd289d15773d621",
+    "artifacts/slip_probe_nominal_001/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "artifacts/slip_probe_mu005_001/probe.csv": "f53ab43d4768bbe46530b3211f2aadfd5bce977455d21726340f07245dfa9d6d",
+    "artifacts/slip_probe_mu005_001/calibration.json": "5a04e58cc60813cdbede36001cac21e7c21a59bc7622d0b5e200ffb46c46c118",
+    "artifacts/slip_probe_mu005_001/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "artifacts/slip_probe_mu005_001/generated/launch_config.json": "93d571bf487b0d889c821740dc41c33f4ba959fa6363a2651a7a164f76efef3b",
+    "artifacts/slip_probe_mu005_001/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "artifacts/slip_probe_mu005_001/generated/robot.sdf": "ef09e6b7000804defac72b46981bbd7e8d3a0fd366957af8eca6b2ad8db79a6f",
+    "artifacts/slip_probe_mu005_001/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+    "artifacts/slip_probe_mu001_001/probe.csv": "a5222f6a25f1d54ace09b27434f9c5a2bb28fd8f3ad509cdfd7bda8de237d04a",
+    "artifacts/slip_probe_mu001_001/calibration.json": "b0ba7676237667b42c2da21333fe752d7f4e1c25226ad9e746501b664ea9fc48",
+    "artifacts/slip_probe_mu001_001/generated/bridge.yaml": "f71834042549a6923e8e8794242b6a2e609815fc53ac27c92aeef4b63b963552",
+    "artifacts/slip_probe_mu001_001/generated/launch_config.json": "719420fd1068c4971e2282b82dff0adbc80e21251ac0e36899a16d797d8f4f19",
+    "artifacts/slip_probe_mu001_001/generated/nav2.yaml": "acf06ac095ed07b52651af4dff1fdc56c00389303087006b46361db5045114c6",
+    "artifacts/slip_probe_mu001_001/generated/robot.sdf": "c68b357d378e9559d2df83edf92fc4b04cf947eada6a63f798702b90331b57fa",
+    "artifacts/slip_probe_mu001_001/generated/warehouse.sdf": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7"
+  },
+  "analysis_script_sha256": "74f0c7e8ce257bc9dc596df0e54f0351d3f1e8104017fd8668989dddd5bcec92",
+  "note": "Package snapshot taken during the same session after calibration; not an independently captured per-probe lock."
+}

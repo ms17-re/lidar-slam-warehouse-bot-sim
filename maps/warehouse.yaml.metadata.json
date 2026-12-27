@@ -1,0 +1,25 @@
+{
+  "map_origin_world": [
+    -4.0,
+    -3.0,
+    0.0
+  ],
+  "alignment_verified": true,
+  "yaml_sha256": "bbd3534afa32c4dc88d8bfd64e9103650a78d32dd9c2854c97fe6ba40f9a014a",
+  "image_sha256": "6a968df2d47f64ece6586131933e840f3da66813bfa0613a94b106f54936a57a",
+  "mapping_config": {
+    "mode": "mapping",
+    "seed": 11,
+    "lidar_stddev": 0.01,
+    "obstacles": 0,
+    "obstacle_positions": [],
+    "spawn_world": [
+      -4,
+      -3,
+      0
+    ],
+    "map": "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM"
+  },
+  "world_sha256": "ac63143f5702c6d9557f8b662daf037783b155d9740918bef6896e62e6666ee7",
+  "robot_sha256": "c7698bab9a4da2ea8be73482c96d8df47c554d7ae74ac77ffcd289d15773d621"
+}

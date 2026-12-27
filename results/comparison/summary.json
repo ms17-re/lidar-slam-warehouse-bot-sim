@@ -1,0 +1,122 @@
+[
+  {
+    "condition": "baseline",
+    "attempted": 5,
+    "valid": 5,
+    "invalid": 0,
+    "localization_valid": 5,
+    "successful_missions": 5,
+    "mission_success_rate": 1.0,
+    "end_to_end_success_rate": 1.0,
+    "success_wilson_95": [
+      0.5655085052479191,
+      1.0
+    ],
+    "collision_count_mean": 0,
+    "collision_count_n": 5,
+    "travel_time_s_mean": 73.2392,
+    "travel_time_s_n": 5,
+    "path_length_m_mean": 28.730070216918072,
+    "path_length_m_n": 5,
+    "position_rmse_m_mean": 0.10526911314579984,
+    "position_rmse_m_n": 5,
+    "heading_rmse_rad_mean": 0.016399332433504398,
+    "heading_rmse_rad_n": 5
+  },
+  {
+    "condition": "noise_5cm",
+    "attempted": 5,
+    "valid": 4,
+    "invalid": 1,
+    "localization_valid": 4,
+    "successful_missions": 4,
+    "mission_success_rate": 1.0,
+    "end_to_end_success_rate": 0.8,
+    "success_wilson_95": [
+      0.5100999795960008,
+      1.0
+    ],
+    "collision_count_mean": 0,
+    "collision_count_n": 4,
+    "travel_time_s_mean": 72.935,
+    "travel_time_s_n": 4,
+    "path_length_m_mean": 28.60836550383397,
+    "path_length_m_n": 4,
+    "position_rmse_m_mean": 0.10244425260981178,
+    "position_rmse_m_n": 4,
+    "heading_rmse_rad_mean": 0.02038405483838632,
+    "heading_rmse_rad_n": 4
+  },
+  {
+    "condition": "noise_10cm",
+    "attempted": 5,
+    "valid": 5,
+    "invalid": 0,
+    "localization_valid": 5,
+    "successful_missions": 5,
+    "mission_success_rate": 1.0,
+    "end_to_end_success_rate": 1.0,
+    "success_wilson_95": [
+      0.5655085052479191,
+      1.0
+    ],
+    "collision_count_mean": 0,
+    "collision_count_n": 5,
+    "travel_time_s_mean": 74.26,
+    "travel_time_s_n": 5,
+    "path_length_m_mean": 28.631586195018343,
+    "path_length_m_n": 5,
+    "position_rmse_m_mean": 0.11039040466414433,
+    "position_rmse_m_n": 5,
+    "heading_rmse_rad_mean": 0.02066917957960095,
+    "heading_rmse_rad_n": 5
+  },
+  {
+    "condition": "density_3",
+    "attempted": 5,
+    "valid": 5,
+    "invalid": 0,
+    "localization_valid": 5,
+    "successful_missions": 5,
+    "mission_success_rate": 1.0,
+    "end_to_end_success_rate": 1.0,
+    "success_wilson_95": [
+      0.5655085052479191,
+      1.0
+    ],
+    "collision_count_mean": 0,
+    "collision_count_n": 5,
+    "travel_time_s_mean": 75.3568,
+    "travel_time_s_n": 5,
+    "path_length_m_mean": 28.871910489104852,
+    "path_length_m_n": 5,
+    "position_rmse_m_mean": 0.10181566496123587,
+    "position_rmse_m_n": 5,
+    "heading_rmse_rad_mean": 0.01682160519866669,
+    "heading_rmse_rad_n": 5
+  },
+  {
+    "condition": "density_6",
+    "attempted": 5,
+    "valid": 5,
+    "invalid": 0,
+    "localization_valid": 5,
+    "successful_missions": 5,
+    "mission_success_rate": 1.0,
+    "end_to_end_success_rate": 1.0,
+    "success_wilson_95": [
+      0.5655085052479191,
+      1.0
+    ],
+    "collision_count_mean": 0,
+    "collision_count_n": 5,
+    "travel_time_s_mean": 80.01520000000001,
+    "travel_time_s_n": 5,
+    "path_length_m_mean": 29.079924097823195,
+    "path_length_m_n": 5,
+    "position_rmse_m_mean": 0.10569396303370455,
+    "position_rmse_m_n": 5,
+    "heading_rmse_rad_mean": 0.019971756146641834,
+    "heading_rmse_rad_n": 5
+  }
+]

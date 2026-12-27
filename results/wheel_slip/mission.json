@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "mission_id": "perimeter_deliveries_v1",
+  "map_origin_world": [
+    -4.0,
+    -3.0,
+    0.0
+  ],
+  "initial_pose_map": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goal_timeout_s": 120.0,
+  "position_tolerance_m": 0.25,
+  "heading_tolerance_rad": 0.25,
+  "goals": [
+    {
+      "name": "receiving",
+      "pose": [
+        8.0,
+        0.0,
+        1.57079632679
+      ]
+    },
+    {
+      "name": "packing",
+      "pose": [
+        8.0,
+        6.0,
+        3.14159265359
+      ]
+    },
+    {
+      "name": "dispatch",
+      "pose": [
+        0.0,
+        6.0,
+        -1.57079632679
+      ]
+    },
+    {
+      "name": "home",
+      "pose": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

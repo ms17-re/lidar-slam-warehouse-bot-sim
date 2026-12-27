@@ -1,0 +1,24 @@
+[
+  {
+    "condition": "baseline",
+    "attempted": 5,
+    "valid": 5,
+    "invalid": 0,
+    "localization_valid": 5,
+    "mission_success_rate": 1.0,
+    "success_wilson_95": [
+      0.5655085052479191,
+      1.0
+    ],
+    "collision_count_mean": 0,
+    "collision_count_n": 5,
+    "travel_time_s_mean": 72.6648,
+    "travel_time_s_n": 5,
+    "path_length_m_mean": 28.606933045992495,
+    "path_length_m_n": 5,
+    "position_rmse_m_mean": 0.10220248762279835,
+    "position_rmse_m_n": 5,
+    "heading_rmse_rad_mean": 0.01856428497989484,
+    "heading_rmse_rad_n": 5
+  }
+]

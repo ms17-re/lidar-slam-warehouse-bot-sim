@@ -1,0 +1,10 @@
+{
+  "plot_script_sha256": "1df1014d3154cd8b1a39cafdeb4cc15f13bf70531d4ab07798eb2b5252db9c50",
+  "telemetry_sha256": {
+    "baseline_seed11/telemetry.csv": "988774e0a4d855b5fb4f0b67d606ee844717763ffed15ae624476d72b488308e",
+    "baseline_seed22/telemetry.csv": "4f01daf0770ff08a0308229621b6562bdc553dac5a44100c743ae93c32b2d90d",
+    "baseline_seed33/telemetry.csv": "86447bba1d4547d1b201b2d63b818fb3afcd022525d0f4db4585fbf79fa51485",
+    "baseline_seed44/telemetry.csv": "87137d4461d72630eda02a84eca308e650e57bcfd0b90a3d8dc74e283c1b72e0",
+    "baseline_seed55/telemetry.csv": "397a1a8103afaae7cc1bacd0ed9fd86bb101906521cea140ff87a07f1119e973"
+  }
+}

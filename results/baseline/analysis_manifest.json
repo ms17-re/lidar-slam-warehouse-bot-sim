@@ -1,0 +1,13 @@
+{
+  "python": "3.12.3",
+  "matplotlib": "3.6.3",
+  "analyzer_sha256": "d1a3f408869d4d799e79aad6171b03644a2c5b769e0a8948b844e7e0a1f89d00",
+  "result_files_sha256": {
+    "baseline_seed11/result.json": "8b93efbec10d6b53a48210d9989e21a4f585abc57c5122501e5085e2fc06479b",
+    "baseline_seed22/result.json": "22e6011e2badf7dfbcbff3c23340a09336c55744d85a57309459e5eec9dfdc56",
+    "baseline_seed33/result.json": "c4cc3d6860e9e39b39e65b5282517efae58ae12e5dc82445168a38e5f94bf1bb",
+    "baseline_seed44/result.json": "483c2fc72cbabcab68a3f0bdb4e1238581fc8e09353e5d1254999498e59e3987",
+    "baseline_seed55/result.json": "967a9332ca2fc4fcb275c4ef0b13414714196a9b45be0f5c8e7d7a6bc32f3e9f"
+  },
+  "experiments_sha256": "68f834cbe8ee6824e958f8b2724a9bfeb4bacf604b51aafd0753b3ce23664df1"
+}

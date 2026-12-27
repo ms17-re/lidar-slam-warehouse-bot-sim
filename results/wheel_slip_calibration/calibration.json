@@ -1,0 +1,35 @@
+[
+  {
+    "wheel_friction": "nominal",
+    "seed": 11,
+    "truth_path_m": 1.42247420928792,
+    "odom_path_m": 1.4000000006534212,
+    "displacement_disagreement_m": 0.0056376047777635325,
+    "truth_heading_change_rad": 1.5944449123132167,
+    "odom_heading_change_rad": 1.5999999999778756,
+    "heading_disagreement_rad": 0.005555087664658842,
+    "collision_count": 0
+  },
+  {
+    "wheel_friction": "0.05",
+    "seed": 11,
+    "truth_path_m": 1.369146479753625,
+    "odom_path_m": 1.4000000000003674,
+    "displacement_disagreement_m": 0.059032033226179365,
+    "truth_heading_change_rad": 0.6322245099049568,
+    "odom_heading_change_rad": 1.5999999999938135,
+    "heading_disagreement_rad": 0.9677754900888567,
+    "collision_count": 0
+  },
+  {
+    "wheel_friction": "0.01",
+    "seed": 11,
+    "truth_path_m": 0.8469316277712764,
+    "odom_path_m": 1.399999999999981,
+    "displacement_disagreement_m": 0.5533435965369206,
+    "truth_heading_change_rad": 0.13709246174742018,
+    "odom_heading_change_rad": 1.5999999999966026,
+    "heading_disagreement_rad": 1.4629075382491825,
+    "collision_count": 0
+  }
+]

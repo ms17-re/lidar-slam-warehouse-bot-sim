@@ -1,0 +1,4 @@
+condition,attempted,valid,invalid,localization_valid,successful_missions,mission_success_rate,end_to_end_success_rate,success_wilson_95,collision_count_mean,collision_count_n,travel_time_s_mean,travel_time_s_n,path_length_m_mean,path_length_m_n,position_rmse_m_mean,position_rmse_m_n,heading_rmse_rad_mean,heading_rmse_rad_n
+baseline,5,5,0,5,5,1.0,1.0,"(0.5655085052479191, 1.0)",0,5,73.15520000000001,5,28.685738783186533,5,0.09867767098973165,5,0.015729612280642756,5
+traction_mu005,5,4,1,4,0,0.0,0.0,"(0.0, 0.48990002040399916)",0,4,,0,,0,1.1563824046680922,4,1.2051428829217934,4
+traction_mu001,5,5,0,5,0,0.0,0.0,"(0.0, 0.43449149475208104)",0.4,5,,0,,0,0.930609954591346,5,0.7174250789938093,5

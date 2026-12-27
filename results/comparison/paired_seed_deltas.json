@@ -1,0 +1,222 @@
+[
+  {
+    "condition": "noise_5cm",
+    "seed": 11,
+    "valid_pair": false,
+    "mission_success_delta": null,
+    "collision_count_delta": null,
+    "travel_time_s_delta": null,
+    "path_length_m_delta": null,
+    "position_rmse_m_delta": null,
+    "heading_rmse_rad_delta": null
+  },
+  {
+    "condition": "noise_5cm",
+    "seed": 22,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": -1.3160000000000025,
+    "path_length_m_delta": -0.28596006998683166,
+    "position_rmse_m_delta": -0.0056826224078720955,
+    "heading_rmse_rad_delta": 0.004512625763342645
+  },
+  {
+    "condition": "noise_5cm",
+    "seed": 33,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": -0.539999999999992,
+    "path_length_m_delta": -0.11887912437541814,
+    "position_rmse_m_delta": -0.007747571419674276,
+    "heading_rmse_rad_delta": 0.001026393004619798
+  },
+  {
+    "condition": "noise_5cm",
+    "seed": 44,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 0.17199999999999704,
+    "path_length_m_delta": 0.07976275024559953,
+    "position_rmse_m_delta": 0.008743599949895195,
+    "heading_rmse_rad_delta": 0.0053199606716656245
+  },
+  {
+    "condition": "noise_5cm",
+    "seed": 55,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 0.6959999999999837,
+    "path_length_m_delta": -0.06496811484820952,
+    "position_rmse_m_delta": 0.004123217768198961,
+    "heading_rmse_rad_delta": 0.004663817398132403
+  },
+  {
+    "condition": "noise_10cm",
+    "seed": 11,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 1.2800000000000011,
+    "path_length_m_delta": -0.09078576341496003,
+    "position_rmse_m_delta": -0.001425667287271365,
+    "heading_rmse_rad_delta": 0.005853493902637844
+  },
+  {
+    "condition": "noise_10cm",
+    "seed": 22,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 0.8319999999999936,
+    "path_length_m_delta": -0.0772152241717663,
+    "position_rmse_m_delta": 0.011020835910204724,
+    "heading_rmse_rad_delta": 0.00476637884279537
+  },
+  {
+    "condition": "noise_10cm",
+    "seed": 33,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 0.8080000000000069,
+    "path_length_m_delta": -0.02946135170199682,
+    "position_rmse_m_delta": -0.004207014387735214,
+    "heading_rmse_rad_delta": 0.0032427656306021797
+  },
+  {
+    "condition": "noise_10cm",
+    "seed": 44,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 0.539999999999992,
+    "path_length_m_delta": -0.16118680123084772,
+    "position_rmse_m_delta": 0.012330530960355204,
+    "heading_rmse_rad_delta": 0.0035000066308986146
+  },
+  {
+    "condition": "noise_10cm",
+    "seed": 55,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 1.6439999999999912,
+    "path_length_m_delta": -0.13377096897908203,
+    "position_rmse_m_delta": 0.007887772396169154,
+    "heading_rmse_rad_delta": 0.003986590723548761
+  },
+  {
+    "condition": "density_3",
+    "seed": 11,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 5.552000000000007,
+    "path_length_m_delta": 0.19229115959049992,
+    "position_rmse_m_delta": -0.014849480110214835,
+    "heading_rmse_rad_delta": 0.0015652850369034348
+  },
+  {
+    "condition": "density_3",
+    "seed": 22,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": -0.06400000000000716,
+    "path_length_m_delta": 0.01658262973505842,
+    "position_rmse_m_delta": -0.0003776979539676789,
+    "heading_rmse_rad_delta": -0.0037109735910596225
+  },
+  {
+    "condition": "density_3",
+    "seed": 33,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 1.7600000000000051,
+    "path_length_m_delta": 0.0829111098517501,
+    "position_rmse_m_delta": -0.010228679409846925,
+    "heading_rmse_rad_delta": 0.003355101463670001
+  },
+  {
+    "condition": "density_3",
+    "seed": 44,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 1.4920000000000044,
+    "path_length_m_delta": 0.1766719792930651,
+    "position_rmse_m_delta": 0.008777505107292041,
+    "heading_rmse_rad_delta": 0.0033735225371930994
+  },
+  {
+    "condition": "density_3",
+    "seed": 55,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 1.847999999999999,
+    "path_length_m_delta": 0.2407444824635192,
+    "position_rmse_m_delta": -0.0005888885560824814,
+    "heading_rmse_rad_delta": -0.0024715716208954415
+  },
+  {
+    "condition": "density_6",
+    "seed": 11,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 9.691999999999993,
+    "path_length_m_delta": 0.4723466628937558,
+    "position_rmse_m_delta": -0.007687805384920296,
+    "heading_rmse_rad_delta": 0.004926835822763039
+  },
+  {
+    "condition": "density_6",
+    "seed": 22,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 3.8840000000000003,
+    "path_length_m_delta": 0.21869977492945125,
+    "position_rmse_m_delta": 0.005973293338897873,
+    "heading_rmse_rad_delta": 0.00348019947683648
+  },
+  {
+    "condition": "density_6",
+    "seed": 33,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 5.488000000000014,
+    "path_length_m_delta": 0.290305642197616,
+    "position_rmse_m_delta": 0.0033993593880771444,
+    "heading_rmse_rad_delta": 0.005719054287789654
+  },
+  {
+    "condition": "density_6",
+    "seed": 44,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 8.040000000000006,
+    "path_length_m_delta": 0.4275186855133839,
+    "position_rmse_m_delta": -0.002422155037081042,
+    "heading_rmse_rad_delta": 0.0030789654295947447
+  },
+  {
+    "condition": "density_6",
+    "seed": 55,
+    "valid_pair": true,
+    "mission_success_delta": 0,
+    "collision_count_delta": 0,
+    "travel_time_s_delta": 6.775999999999996,
+    "path_length_m_delta": 0.3403986389913918,
+    "position_rmse_m_delta": 0.0028615571345498997,
+    "heading_rmse_rad_delta": 0.0006570635487032662
+  }
+]

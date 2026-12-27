@@ -1,0 +1,2 @@
+condition,attempted,valid,invalid,localization_valid,mission_success_rate,success_wilson_95,collision_count_mean,collision_count_n,travel_time_s_mean,travel_time_s_n,path_length_m_mean,path_length_m_n,position_rmse_m_mean,position_rmse_m_n,heading_rmse_rad_mean,heading_rmse_rad_n
+baseline,5,5,0,5,1.0,"(0.5655085052479191, 1.0)",0,5,72.6648,5,28.606933045992495,5,0.10220248762279835,5,0.01856428497989484,5

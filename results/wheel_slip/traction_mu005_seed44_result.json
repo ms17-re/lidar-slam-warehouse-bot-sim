@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "mission": {
+    "schema_version": 1,
+    "mission_id": "perimeter_deliveries_v1",
+    "map_origin_world": [
+      -4.0,
+      -3.0,
+      0.0
+    ],
+    "initial_pose_map": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "goal_timeout_s": 120.0,
+    "position_tolerance_m": 0.25,
+    "heading_tolerance_rad": 0.25,
+    "goals": [
+      {
+        "name": "receiving",
+        "pose": [
+          8.0,
+          0.0,
+          1.57079632679
+        ]
+      },
+      {
+        "name": "packing",
+        "pose": [
+          8.0,
+          6.0,
+          3.14159265359
+        ]
+      },
+      {
+        "name": "dispatch",
+        "pose": [
+          0.0,
+          6.0,
+          -1.57079632679
+        ]
+      },
+      {
+        "name": "home",
+        "pose": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "goals": [
+    {
+      "name": "receiving",
+      "outcome": "succeeded",
+      "elapsed_s": 20.752,
+      "nav2_status": 4,
+      "nav2_error_code": 0,
+      "nav2_error_message": "",
+      "truth_goal_position_error_m": 0.24910527792961057,
+      "truth_goal_heading_error_rad": 0.9496179677861528,
+      "estimated_goal_position_error_m": 0.049734022155089694,
+      "estimated_goal_heading_error_rad": 0.24702850501594598
+    },
+    {
+      "name": "packing",
+      "outcome": "nav2_failed",
+      "elapsed_s": 41.34,
+      "nav2_status": 6,
+      "nav2_error_code": 208,
+      "nav2_error_message": "",
+      "truth_goal_position_error_m": 7.009144450522068,
+      "truth_goal_heading_error_rad": 1.6097030816205573
+    }
+  ],
+  "valid": true,
+  "success": false,
+  "travel_time_s": 62.1,
+  "path_length_m": 15.045984029166858,
+  "truth_samples": 575,
+  "matched_samples": 575,
+  "localization_coverage": 1.0,
+  "position_rmse_m": 2.4651732291580357,
+  "heading_rmse_rad": 1.4658537941543803,
+  "collision_count": 0,
+  "truth_max_gap_s": 0.10800000000000409,
+  "path_valid": true,
+  "localization_valid": true
+}

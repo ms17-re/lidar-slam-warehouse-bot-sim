@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "seeds": [11, 22, 33, 44, 55],
+  "conditions": [
+    {"name": "baseline", "lidar_stddev": 0.01, "obstacles": 0},
+    {"name": "traction_mu005", "lidar_stddev": 0.01, "obstacles": 0, "wheel_friction": 0.05},
+    {"name": "traction_mu001", "lidar_stddev": 0.01, "obstacles": 0, "wheel_friction": 0.01}
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "resolution_m": 0.05,
+  "width_cells": 200,
+  "height_cells": 159,
+  "grid_origin": [
+    -1.024,
+    -0.983,
+    0
+  ],
+  "fixed_map_origin_world": [
+    -4.0,
+    -3.0,
+    0.0
+  ],
+  "goals": [
+    {
+      "name": "receiving",
+      "center_free": true,
+      "nearest_occupied_m": 0.9010355153932611,
+      "gray_value": 254
+    },
+    {
+      "name": "packing",
+      "center_free": true,
+      "nearest_occupied_m": 0.9212301558242653,
+      "gray_value": 254
+    },
+    {
+      "name": "dispatch",
+      "center_free": true,
+      "nearest_occupied_m": 0.8990355944010225,
+      "gray_value": 254
+    },
+    {
+      "name": "home",
+      "center_free": true,
+      "nearest_occupied_m": 0.8990355944010225,
+      "gray_value": 254
+    }
+  ],
+  "geometry_checks": [
+    {
+      "box": 0,
+      "median_distance_to_occupied_m": 0.09540513453893884,
+      "p95_distance_to_occupied_m": 0.13876473965378838
+    },
+    {
+      "box": 1,
+      "median_distance_to_occupied_m": 0.07088806642436152,
+      "p95_distance_to_occupied_m": 0.12650514524191797
+    },
+    {
+      "box": 2,
+      "median_distance_to_occupied_m": 0.08360055510140413,
+      "p95_distance_to_occupied_m": 0.16008301509159925
+    },
+    {
+      "box": 3,
+      "median_distance_to_occupied_m": 0.0766158265909333,
+      "p95_distance_to_occupied_m": 0.13538349351398277
+    },
+    {
+      "box": 4,
+      "median_distance_to_occupied_m": 0.015009300399877752,
+      "p95_distance_to_occupied_m": 0.042011903075200266
+    },
+    {
+      "box": 5,
+      "median_distance_to_occupied_m": 0.01657559342120647,
+      "p95_distance_to_occupied_m": 0.045035916419758605
+    },
+    {
+      "box": 6,
+      "median_distance_to_occupied_m": 0.014448440456638206,
+      "p95_distance_to_occupied_m": 0.03151558051019918
+    }
+  ],
+  "note": "Geometry proximity is diagnostic; inspect coverage and the overlay before registration."
+}

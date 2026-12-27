@@ -1,0 +1,33 @@
+{
+  "kind": "recorded_telemetry_animation",
+  "seed": 22,
+  "selection": "Seed 22: valid in all conditions, includes a collision; illustrative, not an aggregate.",
+  "mission_playback_speed": 8,
+  "calibration_playback_speed": 1,
+  "fps": 10,
+  "timing": "Elapsed from each first recorded telemetry sample; ended trials hold their final pose. No new simulation.",
+  "script_sha256": "7a94a2e90be48011af26b494f820b68f08630471e22da0348236a7995b14387f",
+  "inputs_sha256": {
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/experiments.json": "147afde08e4bdf25339144d5848a840c570d259fd61018f10e6b5b221d4fd271",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/mission.json": "0bd111ad2e1a5fbfd2a6d68e72d527d2faa942b5578846085d5d46dc0bf45c0c",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/manifest.json": "342ccbaab739d1705c63b0b7ee22fb53cfcdfc4c25a3b3710bf6d770c27e04fd",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/reference_map/warehouse.yaml": "c47fbca33af35c270c508095a963ea32ed61b22bdfbe130a13bcc676057c7b42",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/reference_map/warehouse.pgm": "6a968df2d47f64ece6586131933e840f3da66813bfa0613a94b106f54936a57a",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/baseline_seed22/result.json": "d855a997d2d164a02eb4536c1ddca1bb78808db3849b4b8670fee8f2a1ec242c",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/baseline_seed22/telemetry.csv": "be7f4336afcef690d4bae8bab50ffad1597299a15e90b1c4e785f84e65915cfb",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/traction_mu005_seed22/result.json": "6e2311cdcd14164e7500b8646f874f7187844c9e46c9234e4e9d8b348604c94c",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/traction_mu005_seed22/telemetry.csv": "2f8266c6a3af7a116274f51ce349ca74b063ab19cc616d5775e608f324cbf9aa",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/traction_mu001_seed22/result.json": "05268cf9b0b21f2190162e80598df68e5e3a9b5c8b8cff1ed319a03653df43ac",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/wheel_slip_001/traction_mu001_seed22/telemetry.csv": "81b299a4aaf0d460908e185ed319556aa185669c8d6893cf36d14637d5a3f7b2",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/slip_probe_nominal_001/calibration.json": "e1f5900b8c08ac43253d6036792fdb650dcb4b75572e390607610af33de9478a",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/slip_probe_nominal_001/probe.csv": "adb7cb42df0d9b487fc297798e6003705dabaf46043c94363dcbddda16fc7ea6",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/slip_probe_mu005_001/calibration.json": "5a04e58cc60813cdbede36001cac21e7c21a59bc7622d0b5e200ffb46c46c118",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/slip_probe_mu005_001/probe.csv": "f53ab43d4768bbe46530b3211f2aadfd5bce977455d21726340f07245dfa9d6d",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/slip_probe_mu001_001/calibration.json": "b0ba7676237667b42c2da21333fe752d7f4e1c25226ad9e746501b664ea9fc48",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/slip_probe_mu001_001/probe.csv": "a5222f6a25f1d54ace09b27434f9c5a2bb28fd8f3ad509cdfd7bda8de237d04a"
+  },
+  "outputs_sha256": {
+    "wheel_slip_calibration.gif": "d6765fddb912ab8c965a6493af53ed564db9776a2adc6de01038ee3e8b484dab",
+    "wheel_slip_missions.gif": "7d5a85104b191d58e001c2681e56e8c338966ddaef6f03ae81ddbe476c88b4cf"
+  }
+}

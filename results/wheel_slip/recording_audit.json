@@ -1,0 +1,441 @@
+{
+  "kind": "recording_integrity_audit",
+  "passed": true,
+  "trials": [
+    {
+      "trial": "baseline_seed11",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 388,
+        "/cmd_vel": 1487,
+        "/odom": 2152,
+        "/benchmark/ground_truth": 2152,
+        "/tf": 3615,
+        "/navigate_to_pose/_action/status": 8,
+        "/clock": 19368,
+        "/benchmark/contacts": 77076,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 123
+      },
+      "audited_contact_messages": 73308,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "baseline_seed22",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 394,
+        "/cmd_vel": 1507,
+        "/odom": 2187,
+        "/benchmark/ground_truth": 2187,
+        "/tf": 3673,
+        "/navigate_to_pose/_action/status": 8,
+        "/clock": 19682,
+        "/benchmark/contacts": 78332,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 125
+      },
+      "audited_contact_messages": 74604,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "baseline_seed33",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 385,
+        "/cmd_vel": 1489,
+        "/odom": 2137,
+        "/benchmark/ground_truth": 2137,
+        "/tf": 3589,
+        "/navigate_to_pose/_action/status": 8,
+        "/clock": 19236,
+        "/benchmark/contacts": 76548,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 124
+      },
+      "audited_contact_messages": 72768,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "baseline_seed44",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 385,
+        "/cmd_vel": 1471,
+        "/odom": 2137,
+        "/benchmark/ground_truth": 2137,
+        "/tf": 3588,
+        "/navigate_to_pose/_action/status": 8,
+        "/clock": 19231,
+        "/benchmark/contacts": 76525,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 123
+      },
+      "audited_contact_messages": 72768,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "baseline_seed55",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 388,
+        "/cmd_vel": 1489,
+        "/odom": 2155,
+        "/benchmark/ground_truth": 2155,
+        "/tf": 3619,
+        "/navigate_to_pose/_action/status": 8,
+        "/clock": 19398,
+        "/benchmark/contacts": 77196,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 123
+      },
+      "audited_contact_messages": 73416,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "traction_mu001_seed11",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 168,
+        "/cmd_vel": 605,
+        "/odom": 928,
+        "/benchmark/ground_truth": 928,
+        "/tf": 1559,
+        "/navigate_to_pose/_action/status": 4,
+        "/clock": 8358,
+        "/benchmark/contacts": 33056,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 47
+      },
+      "audited_contact_messages": 29460,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "traction_mu001_seed22",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 153,
+        "/cmd_vel": 542,
+        "/odom": 845,
+        "/benchmark/ground_truth": 845,
+        "/navigate_to_pose/_action/status": 5,
+        "/tf": 1419,
+        "/clock": 7611,
+        "/benchmark/contacts": 30094,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 41
+      },
+      "audited_contact_messages": 26244,
+      "recorded_nonfloor_names": [
+        "fixed_1::body::collision",
+        "turtlebot3_waffle::camera_link::collision"
+      ],
+      "offline_collision_episodes": 1,
+      "online_collision_episodes": 1
+    },
+    {
+      "trial": "traction_mu001_seed33",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 181,
+        "/cmd_vel": 652,
+        "/odom": 1002,
+        "/benchmark/ground_truth": 1002,
+        "/tf": 1683,
+        "/navigate_to_pose/_action/status": 4,
+        "/clock": 9016,
+        "/benchmark/contacts": 35688,
+        "/map": 1,
+        "/initialpose": 3,
+        "/amcl_pose": 51
+      },
+      "audited_contact_messages": 31944,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "traction_mu001_seed44",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 332,
+        "/cmd_vel": 1106,
+        "/odom": 1846,
+        "/benchmark/ground_truth": 1846,
+        "/tf": 3101,
+        "/navigate_to_pose/_action/status": 4,
+        "/clock": 16616,
+        "/benchmark/contacts": 66088,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 89
+      },
+      "audited_contact_messages": 62184,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "traction_mu001_seed55",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 146,
+        "/cmd_vel": 509,
+        "/odom": 810,
+        "/benchmark/ground_truth": 810,
+        "/tf": 1360,
+        "/navigate_to_pose/_action/status": 5,
+        "/clock": 7288,
+        "/benchmark/contacts": 28686,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 41
+      },
+      "audited_contact_messages": 24707,
+      "recorded_nonfloor_names": [
+        "fixed_1::body::collision",
+        "turtlebot3_waffle::base_link::base_collision"
+      ],
+      "offline_collision_episodes": 1,
+      "online_collision_episodes": 1
+    },
+    {
+      "trial": "traction_mu005_seed11",
+      "valid_mission": false,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 308,
+        "/cmd_vel": 1,
+        "/odom": 1709,
+        "/benchmark/ground_truth": 1709,
+        "/tf": 3722,
+        "/clock": 15379,
+        "/benchmark/contacts": 61118,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 2
+      },
+      "note": "Invalid attempt retained; no navigation performance audit claimed"
+    },
+    {
+      "trial": "traction_mu005_seed22",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 496,
+        "/cmd_vel": 1922,
+        "/odom": 2760,
+        "/benchmark/ground_truth": 2760,
+        "/tf": 4636,
+        "/navigate_to_pose/_action/status": 4,
+        "/clock": 24841,
+        "/benchmark/contacts": 98968,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 100
+      },
+      "audited_contact_messages": 95448,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "traction_mu005_seed33",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 122,
+        "/cmd_vel": 434,
+        "/odom": 680,
+        "/benchmark/ground_truth": 681,
+        "/tf": 1145,
+        "/navigate_to_pose/_action/status": 2,
+        "/clock": 6150,
+        "/benchmark/contacts": 24338,
+        "/map": 1,
+        "/initialpose": 2,
+        "/amcl_pose": 37
+      },
+      "audited_contact_messages": 20928,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "traction_mu005_seed44",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 332,
+        "/cmd_vel": 1106,
+        "/odom": 1845,
+        "/benchmark/ground_truth": 1845,
+        "/tf": 3097,
+        "/navigate_to_pose/_action/status": 4,
+        "/clock": 16603,
+        "/benchmark/contacts": 66016,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 83
+      },
+      "audited_contact_messages": 62292,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    },
+    {
+      "trial": "traction_mu005_seed55",
+      "valid_mission": true,
+      "passed": true,
+      "recorded_message_counts": {
+        "/tf_static": 1,
+        "/scan": 387,
+        "/cmd_vel": 1306,
+        "/odom": 2150,
+        "/benchmark/ground_truth": 2149,
+        "/tf": 3610,
+        "/navigate_to_pose/_action/status": 4,
+        "/clock": 19348,
+        "/benchmark/contacts": 76993,
+        "/map": 1,
+        "/initialpose": 4,
+        "/amcl_pose": 98
+      },
+      "audited_contact_messages": 73200,
+      "recorded_nonfloor_names": [],
+      "offline_collision_episodes": 0,
+      "online_collision_episodes": 0
+    }
+  ],
+  "current_collection_control_checks": [
+    {
+      "path": "implementation/assets.py",
+      "matches_collection": true
+    },
+    {
+      "path": "implementation/mission.py",
+      "matches_collection": true
+    },
+    {
+      "path": "implementation/metrics.py",
+      "matches_collection": true
+    },
+    {
+      "path": "implementation/suite.py",
+      "matches_collection": true
+    },
+    {
+      "path": "warehouse_benchmark/launch/warehouse.launch.py",
+      "matches_collection": true
+    },
+    {
+      "path": "warehouse_benchmark/worlds/layout.json",
+      "matches_collection": true
+    },
+    {
+      "path": "warehouse_benchmark/config/mission.json",
+      "matches_collection": true
+    },
+    {
+      "path": "warehouse_benchmark/config/experiments.json",
+      "matches_collection": true
+    },
+    {
+      "path": "warehouse_benchmark/config/bag_qos.yaml",
+      "matches_collection": true
+    }
+  ],
+  "script_sha256": "61346e7e28aed6ae631799b1e417c7cf8b8f4001ce012b4435b37bb60762da80",
+  "input_files_sha256": {
+    "baseline_seed11/result.json": "92e09edf8c14bde3a2cce1473e2853d02cba8dea379c6dd14296e3b0898a6db8",
+    "baseline_seed11/bag/metadata.yaml": "eb3221dfb1d297c964a74b3fc8e24e29bcb7b522d38c2b140cc706636b2a001c",
+    "baseline_seed11/bag/bag_0.mcap": "a31b489fcc6ec2fb31fb69d0ac2d1560ddbf0bcf420440a6a2a5261c92a734b8",
+    "baseline_seed22/result.json": "d855a997d2d164a02eb4536c1ddca1bb78808db3849b4b8670fee8f2a1ec242c",
+    "baseline_seed22/bag/metadata.yaml": "a1a039f625237bd46861001254cffe76ece57357c0cc5a12bb260c1da08b0a40",
+    "baseline_seed22/bag/bag_0.mcap": "4fb4bf7742acaca782fafb4560f272a353e53b270a8dff0dce4efa752edcfef9",
+    "baseline_seed33/result.json": "703e8535c714bf2eebbaf82347486b882dc12695dbf8d8f8f995d080da1eb69b",
+    "baseline_seed33/bag/metadata.yaml": "263b6c01b55ad010438b7fb053f8fc86c14007069517ded3c502423d5e6ca449",
+    "baseline_seed33/bag/bag_0.mcap": "fdbbb0ffa92fe215519c360cd5b225a4497ea805fa05acc011ae1486cd300eb6",
+    "baseline_seed44/result.json": "210ec22066533e32d16e91eb45257c492f587e9f4e82f058f2fced106e49b3e9",
+    "baseline_seed44/bag/metadata.yaml": "b52e3e57f45fa6bab39cb0b0bfaaf492ee2c9c52bd6369ac38b5030a727ebd45",
+    "baseline_seed44/bag/bag_0.mcap": "4624796f61f2e6fe011ed3c6e9f364b343b2fc01c77c7ff1545fae30be88218e",
+    "baseline_seed55/result.json": "d0b72b08fea89e8dcb78e6673eaba53ec0642eb6392e6c72c7dfab3fc043d661",
+    "baseline_seed55/bag/metadata.yaml": "6a0135f327b3c15b66b2e4539a3b16261bea0497087846a3ad16e91e42425ac6",
+    "baseline_seed55/bag/bag_0.mcap": "1dd8859dbeccaff396079550bc523a40949d72ac69cf516936b7d11c1483196f",
+    "traction_mu001_seed11/result.json": "f92a204d0fdf27ec3f154174fc30d0d952ce84f3d4a72f576f4b5f3d2369cbf1",
+    "traction_mu001_seed11/bag/metadata.yaml": "f77ff7eb12c33e09d40dbe433a2c4c993e70664345306b4e89540fa175c1168a",
+    "traction_mu001_seed11/bag/bag_0.mcap": "c664b19faa9fb4fdb3a4014f2b641f091348dc0c64de6fa37303a08da8030bd0",
+    "traction_mu001_seed22/result.json": "05268cf9b0b21f2190162e80598df68e5e3a9b5c8b8cff1ed319a03653df43ac",
+    "traction_mu001_seed22/bag/metadata.yaml": "c26fa3873844c6b0024b00dd353a9c21b9cad84aac5a1e192ea7438a073b302b",
+    "traction_mu001_seed22/bag/bag_0.mcap": "4365beeab558b894768f3d8235c4da8d883c02f38c5c65a825e59b089404d467",
+    "traction_mu001_seed33/result.json": "f3ac20a1864d81aaa2a522891426f626715ddcac6a9c266abf15f0187913c77c",
+    "traction_mu001_seed33/bag/metadata.yaml": "4086c11d852dc4ab5ef8430919a1ea264d7c5074512ce72ee7bba2e845775d60",
+    "traction_mu001_seed33/bag/bag_0.mcap": "91774cc37a2e2293d61e2bc9e07dc9b5afc02f1cc9d236c4b47c245c1f36281b",
+    "traction_mu001_seed44/result.json": "5898654fa045ef3c0d394dce1c6a361cbdb97f0a2adf95fc6a987813c5ec24e3",
+    "traction_mu001_seed44/bag/metadata.yaml": "03b7993df30c7351b54999a58a16b68ae1853f691dda1ec6e275cba1db26c941",
+    "traction_mu001_seed44/bag/bag_0.mcap": "c7e96960acfaa55b46ac1644bd204c3c102ddf91b7536cb10bdcf0df5dccc110",
+    "traction_mu001_seed55/result.json": "8a74f5b66d251e7834df0e7189822394129d511baa6930f5c2af8775c28b7591",
+    "traction_mu001_seed55/bag/metadata.yaml": "d90ab2913d4862cc31924eb679d93b99e28a85c570ae5d4715ae3b390a73fe7b",
+    "traction_mu001_seed55/bag/bag_0.mcap": "89353ab88970f6eed136aef07733b89c04a0331f8b48e837a18b28a4f71aad0f",
+    "traction_mu005_seed11/result.json": "022a89a3a9603cecce44fd7cbd668b52486f76c1e5bdf2d4811f4ce8914c2eff",
+    "traction_mu005_seed11/bag/metadata.yaml": "929a9732e2ae9d9e4affbfa4e128c928ae3c8eeedc727f16f1c3faf90eadc76e",
+    "traction_mu005_seed11/bag/bag_0.mcap": "c9321658005f1922108da7a79d1f27125d2867676e9d2bbfb303a87adffde1a8",
+    "traction_mu005_seed22/result.json": "6e2311cdcd14164e7500b8646f874f7187844c9e46c9234e4e9d8b348604c94c",
+    "traction_mu005_seed22/bag/metadata.yaml": "50c508911801f6f645d9cca228f02f9ecc6d033fc169578426d9ad0e43fa9010",
+    "traction_mu005_seed22/bag/bag_0.mcap": "cf2148a20e63bbfccbfc30d91caaf168b04fec1730846a5e7f3db81220de8a50",
+    "traction_mu005_seed33/result.json": "c7975d29e8fedceb754fc05e0642499578ca83f6f4da893847d001ed15075658",
+    "traction_mu005_seed33/bag/metadata.yaml": "4f81c6433b91f839620f495c431effe129d53624fe50232cc7f55614c8031cf0",
+    "traction_mu005_seed33/bag/bag_0.mcap": "00df6ded21a85ebd15598249c94969394bec8f87d6209d31d5a9cd3270f7473e",
+    "traction_mu005_seed44/result.json": "b1cba2af09f4ed7120352a26df64a5a8a67511b1ae5ef21085284b34ab9778a4",
+    "traction_mu005_seed44/bag/metadata.yaml": "cfeb4a4bac7dd1acd0ff8fcdbab777eba06c732a430d6107fa6e4510d512afa3",
+    "traction_mu005_seed44/bag/bag_0.mcap": "1530439864cf7fcc5c7b021dbc64897af234a8b4a7c24b322ec4bd6c3177ca6a",
+    "traction_mu005_seed55/result.json": "1d93569eb35bd37d3e4762d1e2c93aabf8f744f4361ff62603e1817ff7035123",
+    "traction_mu005_seed55/bag/metadata.yaml": "48b043cc51e42089f7d63923671fbd061a0b2f8fe5c29acdd51113177dd8a13c",
+    "traction_mu005_seed55/bag/bag_0.mcap": "bc0003bfd1bbb8a640ecd52c07c9d0624ed057161020482344539749c9caf7ee",
+    "manifest.json": "342ccbaab739d1705c63b0b7ee22fb53cfcdfc4c25a3b3710bf6d770c27e04fd"
+  },
+  "note": "Contact audit uses recorded sensor timestamps and excludes physical floor support; invalid attempts stay explicit."
+}

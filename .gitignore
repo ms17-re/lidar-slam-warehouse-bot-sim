@@ -1,0 +1,17 @@
+build/
+install/
+log/
+__pycache__/
+.pytest_cache/
+tmp/pdfs/
+# Personal learning materials and their report generator.
+/output/pdf/
+/scripts/build_findings_report.py
+/docs/LEARNING_VIDEOS.md
+artifacts/
+maps/*.pgm
+maps/*.yaml
+maps/*.data
+maps/*.posegraph
+!maps/warehouse.yaml
+!maps/warehouse.pgm

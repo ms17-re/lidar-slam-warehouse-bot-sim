@@ -1,0 +1,87 @@
+{
+  "expected_trials": 25,
+  "recorded_trials": 5,
+  "missing": [
+    {
+      "condition": "density_3",
+      "seed": 11
+    },
+    {
+      "condition": "density_3",
+      "seed": 22
+    },
+    {
+      "condition": "density_3",
+      "seed": 33
+    },
+    {
+      "condition": "density_3",
+      "seed": 44
+    },
+    {
+      "condition": "density_3",
+      "seed": 55
+    },
+    {
+      "condition": "density_6",
+      "seed": 11
+    },
+    {
+      "condition": "density_6",
+      "seed": 22
+    },
+    {
+      "condition": "density_6",
+      "seed": 33
+    },
+    {
+      "condition": "density_6",
+      "seed": 44
+    },
+    {
+      "condition": "density_6",
+      "seed": 55
+    },
+    {
+      "condition": "noise_10cm",
+      "seed": 11
+    },
+    {
+      "condition": "noise_10cm",
+      "seed": 22
+    },
+    {
+      "condition": "noise_10cm",
+      "seed": 33
+    },
+    {
+      "condition": "noise_10cm",
+      "seed": 44
+    },
+    {
+      "condition": "noise_10cm",
+      "seed": 55
+    },
+    {
+      "condition": "noise_5cm",
+      "seed": 11
+    },
+    {
+      "condition": "noise_5cm",
+      "seed": 22
+    },
+    {
+      "condition": "noise_5cm",
+      "seed": 33
+    },
+    {
+      "condition": "noise_5cm",
+      "seed": 44
+    },
+    {
+      "condition": "noise_5cm",
+      "seed": 55
+    }
+  ],
+  "complete": false
+}
