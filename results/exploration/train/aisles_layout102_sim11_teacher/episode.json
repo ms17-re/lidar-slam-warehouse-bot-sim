@@ -1,0 +1,9 @@
+{
+  "id": "aisles_layout102_sim11_teacher",
+  "split": "train",
+  "family": "aisles",
+  "layout_seed": 102,
+  "simulation_seed": 11,
+  "policy": "teacher",
+  "ros_domain_id": 51
+}

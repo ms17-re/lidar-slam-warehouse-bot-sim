@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "policy": "learned",
+  "stop_reason": "no_reachable_frontier",
+  "elapsed_s": 78.38,
+  "decisions": 13,
+  "goals": 6,
+  "failed_goals": 0,
+  "collision_episodes": 0,
+  "repeated_target_visits": 0
+}

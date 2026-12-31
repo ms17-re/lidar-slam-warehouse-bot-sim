@@ -1,0 +1,316 @@
+{
+  "note": "Retrospective analysis only; test observations do not update the model.",
+  "learned_choices": 33,
+  "teacher_agreements": 31,
+  "learned_multicandidate_choices": 33,
+  "multicandidate_teacher_agreements": 31,
+  "unsuccessful_choices": [
+    {
+      "episode": "rooms_layout302_sim44_learned",
+      "decision_id": 2,
+      "decision_elapsed_s": 6.388000000000001,
+      "outcome": {
+        "decision_id": 2,
+        "pose": [
+          4.764276597772481,
+          0.4173201885224642,
+          0.11710874456686428
+        ],
+        "elapsed_s": 36.403999999999996,
+        "outcome": "canceled",
+        "goal_elapsed_s": 30.016,
+        "terminal_status": 5,
+        "cancel_reason": "replan",
+        "nav2_error_code": 0
+      },
+      "teacher_agreed": true,
+      "selected_candidate": {
+        "id": "10:1",
+        "pose": [
+          4.764276597772481,
+          0.4173201885224642,
+          0.11710874456686428
+        ],
+        "frontier_cells": 1937,
+        "features": [
+          4.117743167490567,
+          96.85000144317746,
+          5.50250016398728,
+          0.32015621664234173,
+          0.7494221286259856,
+          0.0,
+          0.0,
+          0.44517502064671877,
+          0.052300000000000006,
+          0.06222822747369433
+        ],
+        "planner_status": "reachable"
+      },
+      "teacher_candidate": {
+        "id": "10:1",
+        "pose": [
+          4.764276597772481,
+          0.4173201885224642,
+          0.11710874456686428
+        ],
+        "frontier_cells": 1937,
+        "features": [
+          4.117743167490567,
+          96.85000144317746,
+          5.50250016398728,
+          0.32015621664234173,
+          0.7494221286259856,
+          0.0,
+          0.0,
+          0.44517502064671877,
+          0.052300000000000006,
+          0.06222822747369433
+        ],
+        "planner_status": "reachable"
+      },
+      "selected_numpy_scores": [
+        -8.015862464904785,
+        -8.086698532104492,
+        -8.270505905151367,
+        8.413878440856934,
+        -8.145458221435547,
+        -8.180167198181152,
+        -8.157814979553223,
+        8.423872947692871
+      ],
+      "selected_features_outside_training_range": [
+        "frontier_m"
+      ],
+      "cancellation_before_90pct": true
+    },
+    {
+      "episode": "rooms_layout302_sim44_learned",
+      "decision_id": 3,
+      "decision_elapsed_s": 36.608,
+      "outcome": {
+        "decision_id": 3,
+        "pose": [
+          6.77848707643866,
+          3.361097138682675,
+          0.6055446636049701
+        ],
+        "elapsed_s": 67.184,
+        "outcome": "canceled",
+        "goal_elapsed_s": 30.564,
+        "terminal_status": 5,
+        "cancel_reason": "replan",
+        "nav2_error_code": 105
+      },
+      "teacher_agreed": true,
+      "selected_candidate": {
+        "id": "14:7",
+        "pose": [
+          6.77848707643866,
+          3.361097138682675,
+          0.6055446636049701
+        ],
+        "frontier_cells": 710,
+        "features": [
+          3.8426986084574963,
+          35.50000052899122,
+          3.477500103637577,
+          0.33541020162296986,
+          0.49152703551952204,
+          0.0,
+          0.0,
+          0.7672955974842768,
+          0.3033666666666666,
+          0.0017751607232607824
+        ],
+        "planner_status": "reachable"
+      },
+      "teacher_candidate": {
+        "id": "14:7",
+        "pose": [
+          6.77848707643866,
+          3.361097138682675,
+          0.6055446636049701
+        ],
+        "frontier_cells": 710,
+        "features": [
+          3.8426986084574963,
+          35.50000052899122,
+          3.477500103637577,
+          0.33541020162296986,
+          0.49152703551952204,
+          0.0,
+          0.0,
+          0.7672955974842768,
+          0.3033666666666666,
+          0.0017751607232607824
+        ],
+        "planner_status": "reachable"
+      },
+      "selected_numpy_scores": [
+        -7.938564777374268,
+        -5.214112281799316,
+        -8.227774620056152,
+        -8.240987777709961,
+        -7.427220344543457,
+        -7.855506420135498,
+        5.324752330780029,
+        7.521849155426025
+      ],
+      "selected_features_outside_training_range": [],
+      "cancellation_before_90pct": false
+    },
+    {
+      "episode": "rooms_layout303_sim44_learned",
+      "decision_id": 2,
+      "decision_elapsed_s": 11.28,
+      "outcome": {
+        "decision_id": 2,
+        "pose": [
+          4.414499848429736,
+          1.4703869352081842,
+          -0.1746721990082397
+        ],
+        "elapsed_s": 41.316,
+        "outcome": "canceled",
+        "goal_elapsed_s": 30.028,
+        "terminal_status": 5,
+        "cancel_reason": "replan",
+        "nav2_error_code": 0
+      },
+      "teacher_agreed": true,
+      "selected_candidate": {
+        "id": "9:3",
+        "pose": [
+          4.414499848429736,
+          1.4703869352081842,
+          -0.1746721990082397
+        ],
+        "frontier_cells": 1635,
+        "features": [
+          5.6025858641824575,
+          81.75000121816993,
+          3.5875001069158325,
+          0.32015621664234173,
+          1.9812682649538151,
+          0.0,
+          0.0,
+          0.46063651591289784,
+          0.09296666666666667,
+          0.19390909305944265
+        ],
+        "planner_status": "reachable"
+      },
+      "teacher_candidate": {
+        "id": "9:3",
+        "pose": [
+          4.414499848429736,
+          1.4703869352081842,
+          -0.1746721990082397
+        ],
+        "frontier_cells": 1635,
+        "features": [
+          5.6025858641824575,
+          81.75000121816993,
+          3.5875001069158325,
+          0.32015621664234173,
+          1.9812682649538151,
+          0.0,
+          0.0,
+          0.46063651591289784,
+          0.09296666666666667,
+          0.19390909305944265
+        ],
+        "planner_status": "reachable"
+      },
+      "selected_numpy_scores": [
+        8.38340950012207,
+        -8.153765678405762,
+        -8.25395393371582,
+        -8.312307357788086,
+        -8.235203742980957,
+        -8.316317558288574,
+        8.416982650756836,
+        -8.043290138244629
+      ],
+      "selected_features_outside_training_range": [],
+      "cancellation_before_90pct": true
+    },
+    {
+      "episode": "rooms_layout303_sim44_learned",
+      "decision_id": 3,
+      "decision_elapsed_s": 41.5,
+      "outcome": {
+        "decision_id": 3,
+        "pose": [
+          7.164498778652748,
+          3.464842971895079,
+          1.1071487177940904
+        ],
+        "elapsed_s": 71.54,
+        "outcome": "canceled",
+        "goal_elapsed_s": 30.04,
+        "terminal_status": 5,
+        "cancel_reason": "replan",
+        "nav2_error_code": 0
+      },
+      "teacher_agreed": true,
+      "selected_candidate": {
+        "id": "14:7",
+        "pose": [
+          7.164498778652748,
+          3.464842971895079,
+          1.1071487177940904
+        ],
+        "frontier_cells": 499,
+        "features": [
+          4.558820368768638,
+          24.950000371783972,
+          4.547500135526062,
+          0.33541020162296986,
+          1.288073015141977,
+          0.0,
+          0.0,
+          0.7528266331658291,
+          0.3443,
+          0.005704508628698313
+        ],
+        "planner_status": "reachable"
+      },
+      "teacher_candidate": {
+        "id": "14:7",
+        "pose": [
+          7.164498778652748,
+          3.464842971895079,
+          1.1071487177940904
+        ],
+        "frontier_cells": 499,
+        "features": [
+          4.558820368768638,
+          24.950000371783972,
+          4.547500135526062,
+          0.33541020162296986,
+          1.288073015141977,
+          0.0,
+          0.0,
+          0.7528266331658291,
+          0.3443,
+          0.005704508628698313
+        ],
+        "planner_status": "reachable"
+      },
+      "selected_numpy_scores": [
+        -7.84773588180542,
+        -7.824358940124512,
+        -8.25277042388916,
+        -4.825206279754639,
+        -0.5671365261077881,
+        -3.293790817260742,
+        -3.689913749694824,
+        7.097661972045898
+      ],
+      "selected_features_outside_training_range": [],
+      "cancellation_before_90pct": false
+    }
+  ],
+  "causal_limit": "Different teacher preference or feature extrapolation does not prove why Nav2 was slow; no counterfactual rollout is claimed."
+}

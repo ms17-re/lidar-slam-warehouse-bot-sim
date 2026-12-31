@@ -1,0 +1,317 @@
+{
+  "torch_version": "2.16.0+cpu",
+  "device": "cpu",
+  "seed": 7,
+  "epochs": 120,
+  "training_decisions": 43,
+  "validation_decisions": 12,
+  "training_multicandidate_decisions": 38,
+  "validation_multicandidate_decisions": 11,
+  "validation_accuracy": 0.8333333134651184,
+  "best_validation_loss": 0.3392036259174347,
+  "export_max_absolute_error": 1.430511474609375e-06,
+  "normalizer_fitted_on": "training feasible candidates only",
+  "training_exclusions": [
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 7,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 8,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 9,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 10,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 11,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 12,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 13,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 14,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 15,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 16,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 17,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 18,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 19,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 20,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 21,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout101_sim11_teacher",
+      "decision": 22,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 6,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 7,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 8,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 9,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 10,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 11,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 12,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 13,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 14,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 15,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 16,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 17,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 18,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 19,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 20,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "aisles_layout103_sim11_teacher",
+      "decision": 21,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout102_sim11_teacher",
+      "decision": 7,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout102_sim11_teacher",
+      "decision": 8,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout102_sim11_teacher",
+      "decision": 9,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout102_sim11_teacher",
+      "decision": 10,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout102_sim11_teacher",
+      "decision": 11,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout102_sim11_teacher",
+      "decision": 12,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout102_sim11_teacher",
+      "decision": 13,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout103_sim11_teacher",
+      "decision": 8,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout103_sim11_teacher",
+      "decision": 9,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout103_sim11_teacher",
+      "decision": 10,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout103_sim11_teacher",
+      "decision": 11,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout103_sim11_teacher",
+      "decision": 12,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout103_sim11_teacher",
+      "decision": 13,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout103_sim11_teacher",
+      "decision": 14,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "staggered_layout103_sim11_teacher",
+      "decision": 15,
+      "reason": "no feasible candidate label"
+    }
+  ],
+  "validation_exclusions": [
+    {
+      "episode": "alcoves_layout201_sim22_teacher",
+      "decision": 6,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "alcoves_layout201_sim22_teacher",
+      "decision": 7,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "alcoves_layout201_sim22_teacher",
+      "decision": 8,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "alcoves_layout201_sim22_teacher",
+      "decision": 9,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "alcoves_layout201_sim22_teacher",
+      "decision": 10,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "alcoves_layout201_sim22_teacher",
+      "decision": 11,
+      "reason": "no feasible candidate label"
+    },
+    {
+      "episode": "alcoves_layout201_sim22_teacher",
+      "decision": 12,
+      "reason": "no feasible candidate label"
+    }
+  ],
+  "source_sha256": "1ac6445f2e9c77b0e32b136690a04a1e4a5fe891080d1ed54b1eb3440ce7e8d2",
+  "inputs_sha256": {
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout101_sim11_teacher/episode.json": "5db2615f97c2727878bf6b0da50a2d15f1b2eb04393a753ee5f9d400af5a6e68",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout101_sim11_teacher/decisions.jsonl": "d022b5f831e02985389b9ffd4a0f5547a6d829e2df8068b7c4fc69bd3f9aab1d",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout101_sim11_teacher/exploration.json": "d129d2a4c32e23955f25e0808a662a4af7a1d6630a1262da22b60e8a3994bd5e",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout102_sim11_teacher/episode.json": "b2b702dfeaa60a6cb93ba43aa6079c4a96affd21bab71e757f7822f6fa342b13",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout102_sim11_teacher/decisions.jsonl": "1d01b65d5549472a578cefd0757665ba492dffec3099ef839cc595eec7d3e0e2",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout102_sim11_teacher/exploration.json": "59f1cadfccf80ee018aa883b8678c2134a5ca82ac799c09f1462ecfebe5a8945",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout103_sim11_teacher/episode.json": "ca962cfb5842fedd6a0aa60200e030a7d042de4e6d4e01f7a41180ca903ace17",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout103_sim11_teacher/decisions.jsonl": "3bc7b7451cb3685a5bad538f3b3dc844b4ac106dd7da29128f6244176d26c3dc",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/aisles_layout103_sim11_teacher/exploration.json": "51ae94a760e2648e705ddc259ecde020b79419d0eda7e4f759c68207ee259bc9",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout101_sim11_teacher/episode.json": "6afd1ec56f9becc590d722799dcc3847cea949ed3f3ff8c1625fb84b74a18978",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout101_sim11_teacher/decisions.jsonl": "87f56efc76d01572e50c68d59aeec696d074167f409215f68fb90bbd41f710d5",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout101_sim11_teacher/exploration.json": "89333316b5a357b55120f05c326399601953d620d0ac45933fbaab27d4870792",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout102_sim11_teacher/episode.json": "b7a7354697a4e4b5d33145eac101f858bd998451a325ddd2b48ea5f9934be1d9",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout102_sim11_teacher/decisions.jsonl": "727b850d58b9db6afce5ad7a984d77a462f2f55dfd7757cfd9baf1be778ba9e3",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout102_sim11_teacher/exploration.json": "84f2063df39b1a9d0a204f794d4600fa8b817c73f711be14a58cf8a693c99065",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout103_sim11_teacher/episode.json": "7dd03e72f278c1ba2275d0fff87e0fa6faf83611a4fa26702f4ccfd0d51bedba",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout103_sim11_teacher/decisions.jsonl": "22c819c02e1f9c23ffc7f0a0229cc1912c647baa73966ff3cc48a1997fd61217",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/train/staggered_layout103_sim11_teacher/exploration.json": "dd7da6ace8289724f5b753d0192acea44bfea8738537af1ff9ff45d3a8dbd42b",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/validation/alcoves_layout201_sim22_teacher/episode.json": "e2eefcc6595945147d732bccdc6f927dad5fff67aa3b27f8af8e8d0af750095f",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/validation/alcoves_layout201_sim22_teacher/decisions.jsonl": "1de2986ce41c9eb286d1e4478027d485cfcde1c4570ac9b063e2d46d7d7a5bb8",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/validation/alcoves_layout201_sim22_teacher/exploration.json": "4cd3e597812717ac6822d7f29a8d37aa12eaabaf521e8018d92191e841208471",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/validation/alcoves_layout202_sim22_teacher/episode.json": "a815707d8d8ac88cb189907901e8c753f7e403df518ef4209f0c5a38ad32c12c",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/validation/alcoves_layout202_sim22_teacher/decisions.jsonl": "8ccfa788fb3ed227394b1446e546250bcce1de3176d16a53e9fb4f59a03b6790",
+    "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/validation/alcoves_layout202_sim22_teacher/exploration.json": "6557c4e381eae07a8e3f0d709e7f801188c5236bcd5311666e9297860f1bd8a6"
+  },
+  "policy_sha256": "8c80d8c572aa1e5c775f28611b9e38a58b059e60ce0aa800679cb0493b9af140",
+  "note": "Offline agreement is not closed-loop performance; no test episode is used for training or selection."
+}

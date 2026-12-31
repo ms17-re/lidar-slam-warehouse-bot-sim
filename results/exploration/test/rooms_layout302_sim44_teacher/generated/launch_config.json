@@ -1,0 +1,14 @@
+{
+  "mode": "mapping",
+  "seed": 44,
+  "lidar_stddev": 0.01,
+  "obstacles": 0,
+  "wheel_friction": null,
+  "obstacle_positions": [],
+  "spawn_world": [
+    -4,
+    -3,
+    0
+  ],
+  "map": "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM"
+}

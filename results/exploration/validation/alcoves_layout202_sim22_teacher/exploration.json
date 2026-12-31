@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "policy": "teacher",
+  "stop_reason": "budget",
+  "elapsed_s": 120.012,
+  "decisions": 6,
+  "goals": 6,
+  "failed_goals": 2,
+  "collision_episodes": 0,
+  "repeated_target_visits": 0
+}

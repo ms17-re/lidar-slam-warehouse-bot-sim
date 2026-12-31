@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "format": "One JSON object per line, decisions.jsonl; corresponding outcomes.jsonl joined by decision_id.",
+  "decision": {
+    "schema_version": "1",
+    "decision_id": "episode-local integer",
+    "sim_s": "simulation timestamp",
+    "elapsed_s": "episode elapsed simulation seconds",
+    "map_sha256": "hash of OBSERVED grid and its metadata",
+    "robot_pose_map": "[x,y,yaw] from TF, not ground truth",
+    "feature_names": "ordered names; see frontiers.FEATURES",
+    "candidates": "variable-length [{id,pose,frontier_cells,features,planner_status}]",
+    "mask": "one boolean per candidate, true only after successful Nav2 path query",
+    "selected_index": "index into full candidate list, or null if no feasible target",
+    "policy": "nearest|teacher|learned",
+    "decision_latency_ms": "wall milliseconds including candidate generation and path checks"
+  },
+  "outcome": {
+    "decision_id": "join key",
+    "outcome": "succeeded|rejected|aborted|timeout|canceled|collision",
+    "elapsed_s": "episode elapsed simulation seconds",
+    "goal_elapsed_s": "simulation seconds",
+    "terminal_status": "ROS action terminal status when available"
+  },
+  "split_rule": "Episode layout family and layout-generation seeds are disjoint across train/validation/test. Test observations and labels never fit normalizers or models."
+}

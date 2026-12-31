@@ -1,0 +1,5 @@
+{"decision_id": 0, "pose": [0.27464211054108745, 0.43127245362010747, 0.7853981633974483], "elapsed_s": 4.036, "outcome": "succeeded", "goal_elapsed_s": 4.0040000000000004, "terminal_status": 4, "cancel_reason": "", "nav2_error_code": 0}
+{"decision_id": 1, "pose": [-0.4380747507406747, -0.5203348727256125, -2.158798930342464], "elapsed_s": 11.888, "outcome": "succeeded", "goal_elapsed_s": 7.816, "terminal_status": 4, "cancel_reason": "", "nav2_error_code": 0}
+{"decision_id": 2, "pose": [5.711925340901467, 1.1610376734325825, 0.2860514417173182], "elapsed_s": 38.024, "outcome": "succeeded", "goal_elapsed_s": 26.012, "terminal_status": 4, "cancel_reason": "", "nav2_error_code": 0}
+{"decision_id": 3, "pose": [6.859251284996989, 3.8068478343441114, 0.8253768505207384], "elapsed_s": 47.188, "outcome": "succeeded", "goal_elapsed_s": 8.940000000000005, "terminal_status": 4, "cancel_reason": "", "nav2_error_code": 0}
+{"decision_id": 4, "pose": [0.05925118366909299, 4.8561425599726356, 2.7928216500058864], "elapsed_s": 67.8, "outcome": "succeeded", "goal_elapsed_s": 20.403999999999996, "terminal_status": 4, "cancel_reason": "", "nav2_error_code": 0}

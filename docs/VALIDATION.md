@@ -79,3 +79,11 @@ The full recording audit passed for all 25 records. Required streams were presen
 - [x] Physically verified simulated wheel-slip calibration and experiments.
 
 Gazebo/layout seeds are controlled; AMCL/Nav2 internal RNG streams and thread scheduling are not explicitly seeded. Bitwise replay across hardware is not promised. Physical-world transfer is not claimed.
+
+## Autonomous exploration extension
+
+The existing saved-map navigation gate was run before implementation: 5/5 valid successes. The exploration study then collected six teacher training episodes and two validation episodes, trained the CPU scorer on 43 labeled decisions, and ran three policies on three held-out layouts with two seeds each: 18/18 valid test episodes.
+
+All reached full reachable-area coverage with zero collisions. The learned policy had four scheduled replanning cancellations. Time/distance and failure interpretation are reported in the [measured findings](../results/exploration/README.md).
+
+Final checks passed: 13 original regression tests, 10 exploration/coverage tests, two PyTorch masking tests, 120 actual-model permutation checks, exported-inference parity, required recording topics and episode events, and identical generated assets across all six matched conditions. The original registered world/robot hashes and frozen runtime source hashes also passed. [Audit evidence](../results/exploration/recording_audit.json)

@@ -1,0 +1,611 @@
+{
+  "source": "artifacts/baseline_20261230T030734Z_kCJ2vn/run",
+  "scope": "Nominal navigation gate only, not a fault-condition comparison",
+  "trials": [
+    {
+      "episode": "baseline_seed11",
+      "result": {
+        "schema_version": 1,
+        "mission": {
+          "schema_version": 1,
+          "mission_id": "perimeter_deliveries_v1",
+          "map_origin_world": [
+            -4.0,
+            -3.0,
+            0.0
+          ],
+          "initial_pose_map": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal_timeout_s": 120.0,
+          "position_tolerance_m": 0.25,
+          "heading_tolerance_rad": 0.25,
+          "goals": [
+            {
+              "name": "receiving",
+              "pose": [
+                8.0,
+                0.0,
+                1.57079632679
+              ]
+            },
+            {
+              "name": "packing",
+              "pose": [
+                8.0,
+                6.0,
+                3.14159265359
+              ]
+            },
+            {
+              "name": "dispatch",
+              "pose": [
+                0.0,
+                6.0,
+                -1.57079632679
+              ]
+            },
+            {
+              "name": "home",
+              "pose": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "goals": [
+          {
+            "name": "receiving",
+            "outcome": "succeeded",
+            "elapsed_s": 20.363999999999997,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.19491154287135523,
+            "truth_goal_heading_error_rad": 0.13352718905675798,
+            "estimated_goal_position_error_m": 0.10591942210705346,
+            "estimated_goal_heading_error_rad": 0.17914056851292548
+          },
+          {
+            "name": "packing",
+            "outcome": "succeeded",
+            "elapsed_s": 15.996000000000002,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.09471377882925049,
+            "truth_goal_heading_error_rad": 0.20394427936945592,
+            "estimated_goal_position_error_m": 0.06542952222145694,
+            "estimated_goal_heading_error_rad": 0.17953357403181736
+          },
+          {
+            "name": "dispatch",
+            "outcome": "succeeded",
+            "elapsed_s": 20.520000000000003,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.06441466351233079,
+            "truth_goal_heading_error_rad": 0.21128219562006834,
+            "estimated_goal_position_error_m": 0.060263899304006115,
+            "estimated_goal_heading_error_rad": 0.17926709680733358
+          },
+          {
+            "name": "home",
+            "outcome": "succeeded",
+            "elapsed_s": 16.016000000000005,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.0990047026699775,
+            "truth_goal_heading_error_rad": 0.16040862496994238,
+            "estimated_goal_position_error_m": 0.04208129338782155,
+            "estimated_goal_heading_error_rad": 0.1661018004595842
+          }
+        ],
+        "valid": true,
+        "success": true,
+        "travel_time_s": 72.92800000000001,
+        "path_length_m": 28.6757939833276,
+        "truth_samples": 675,
+        "matched_samples": 675,
+        "localization_coverage": 1.0,
+        "position_rmse_m": 0.09934766400691208,
+        "heading_rmse_rad": 0.019024466619211734,
+        "collision_count": 0,
+        "truth_max_gap_s": 0.10800000000000409,
+        "path_valid": true,
+        "localization_valid": true
+      },
+      "sha256": "1da31a8704731f8361f31eba977c07885d2672cb06a90adcb547adf682279910"
+    },
+    {
+      "episode": "baseline_seed22",
+      "result": {
+        "schema_version": 1,
+        "mission": {
+          "schema_version": 1,
+          "mission_id": "perimeter_deliveries_v1",
+          "map_origin_world": [
+            -4.0,
+            -3.0,
+            0.0
+          ],
+          "initial_pose_map": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal_timeout_s": 120.0,
+          "position_tolerance_m": 0.25,
+          "heading_tolerance_rad": 0.25,
+          "goals": [
+            {
+              "name": "receiving",
+              "pose": [
+                8.0,
+                0.0,
+                1.57079632679
+              ]
+            },
+            {
+              "name": "packing",
+              "pose": [
+                8.0,
+                6.0,
+                3.14159265359
+              ]
+            },
+            {
+              "name": "dispatch",
+              "pose": [
+                0.0,
+                6.0,
+                -1.57079632679
+              ]
+            },
+            {
+              "name": "home",
+              "pose": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "goals": [
+          {
+            "name": "receiving",
+            "outcome": "succeeded",
+            "elapsed_s": 20.36,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.15159208588872852,
+            "truth_goal_heading_error_rad": 0.1587780403044472,
+            "estimated_goal_position_error_m": 0.06416295868948334,
+            "estimated_goal_heading_error_rad": 0.1743038044933367
+          },
+          {
+            "name": "packing",
+            "outcome": "succeeded",
+            "elapsed_s": 16.124,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.14468015204273735,
+            "truth_goal_heading_error_rad": 0.15426730404091415,
+            "estimated_goal_position_error_m": 0.1016595767542991,
+            "estimated_goal_heading_error_rad": 0.16362688530543013
+          },
+          {
+            "name": "dispatch",
+            "outcome": "succeeded",
+            "elapsed_s": 20.472,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.04192496920190098,
+            "truth_goal_heading_error_rad": 0.18979073592989937,
+            "estimated_goal_position_error_m": 0.07683994004920396,
+            "estimated_goal_heading_error_rad": 0.17371122499633704
+          },
+          {
+            "name": "home",
+            "outcome": "succeeded",
+            "elapsed_s": 15.991999999999997,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.08520466845455912,
+            "truth_goal_heading_error_rad": 0.18955858812492793,
+            "estimated_goal_position_error_m": 0.015313197636584494,
+            "estimated_goal_heading_error_rad": 0.16602455017317908
+          }
+        ],
+        "valid": true,
+        "success": true,
+        "travel_time_s": 73.012,
+        "path_length_m": 28.77046926877981,
+        "truth_samples": 676,
+        "matched_samples": 676,
+        "localization_coverage": 1.0,
+        "position_rmse_m": 0.09676434621918893,
+        "heading_rmse_rad": 0.01983038664362475,
+        "collision_count": 0,
+        "truth_max_gap_s": 0.10800000000000409,
+        "path_valid": true,
+        "localization_valid": true
+      },
+      "sha256": "47bd533af43395f758f2b00e5b5a2baa8fa26c91b87d4d243e94738c74c7f2bb"
+    },
+    {
+      "episode": "baseline_seed33",
+      "result": {
+        "schema_version": 1,
+        "mission": {
+          "schema_version": 1,
+          "mission_id": "perimeter_deliveries_v1",
+          "map_origin_world": [
+            -4.0,
+            -3.0,
+            0.0
+          ],
+          "initial_pose_map": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal_timeout_s": 120.0,
+          "position_tolerance_m": 0.25,
+          "heading_tolerance_rad": 0.25,
+          "goals": [
+            {
+              "name": "receiving",
+              "pose": [
+                8.0,
+                0.0,
+                1.57079632679
+              ]
+            },
+            {
+              "name": "packing",
+              "pose": [
+                8.0,
+                6.0,
+                3.14159265359
+              ]
+            },
+            {
+              "name": "dispatch",
+              "pose": [
+                0.0,
+                6.0,
+                -1.57079632679
+              ]
+            },
+            {
+              "name": "home",
+              "pose": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "goals": [
+          {
+            "name": "receiving",
+            "outcome": "succeeded",
+            "elapsed_s": 20.276,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.10998542660666344,
+            "truth_goal_heading_error_rad": 0.20167722933941334,
+            "estimated_goal_position_error_m": 0.044945630613968876,
+            "estimated_goal_heading_error_rad": 0.18456562439730617
+          },
+          {
+            "name": "packing",
+            "outcome": "succeeded",
+            "elapsed_s": 16.184,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.13407177602961107,
+            "truth_goal_heading_error_rad": 0.16137950062196316,
+            "estimated_goal_position_error_m": 0.05841322532428112,
+            "estimated_goal_heading_error_rad": 0.17173355086856068
+          },
+          {
+            "name": "dispatch",
+            "outcome": "succeeded",
+            "elapsed_s": 20.547999999999995,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.0671610315935609,
+            "truth_goal_heading_error_rad": 0.17554258866184735,
+            "estimated_goal_position_error_m": 0.09239683684932591,
+            "estimated_goal_heading_error_rad": 0.17297183185629295
+          },
+          {
+            "name": "home",
+            "outcome": "succeeded",
+            "elapsed_s": 15.832,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.04820588337836639,
+            "truth_goal_heading_error_rad": 0.17035952005906208,
+            "estimated_goal_position_error_m": 0.06940705237684265,
+            "estimated_goal_heading_error_rad": 0.17513316530389683
+          }
+        ],
+        "valid": true,
+        "success": true,
+        "travel_time_s": 72.852,
+        "path_length_m": 28.674801053557193,
+        "truth_samples": 675,
+        "matched_samples": 675,
+        "localization_coverage": 1.0,
+        "position_rmse_m": 0.09739293541679842,
+        "heading_rmse_rad": 0.015680258053689104,
+        "collision_count": 0,
+        "truth_max_gap_s": 0.10800000000000409,
+        "path_valid": true,
+        "localization_valid": true
+      },
+      "sha256": "3c76efe53688527f283151884ba1f78265d5d035ea7d43338edfe31a4368b424"
+    },
+    {
+      "episode": "baseline_seed44",
+      "result": {
+        "schema_version": 1,
+        "mission": {
+          "schema_version": 1,
+          "mission_id": "perimeter_deliveries_v1",
+          "map_origin_world": [
+            -4.0,
+            -3.0,
+            0.0
+          ],
+          "initial_pose_map": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal_timeout_s": 120.0,
+          "position_tolerance_m": 0.25,
+          "heading_tolerance_rad": 0.25,
+          "goals": [
+            {
+              "name": "receiving",
+              "pose": [
+                8.0,
+                0.0,
+                1.57079632679
+              ]
+            },
+            {
+              "name": "packing",
+              "pose": [
+                8.0,
+                6.0,
+                3.14159265359
+              ]
+            },
+            {
+              "name": "dispatch",
+              "pose": [
+                0.0,
+                6.0,
+                -1.57079632679
+              ]
+            },
+            {
+              "name": "home",
+              "pose": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "goals": [
+          {
+            "name": "receiving",
+            "outcome": "succeeded",
+            "elapsed_s": 20.432,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.15258448658972232,
+            "truth_goal_heading_error_rad": 0.15575594547314164,
+            "estimated_goal_position_error_m": 0.08244648855465034,
+            "estimated_goal_heading_error_rad": 0.16147387646336342
+          },
+          {
+            "name": "packing",
+            "outcome": "succeeded",
+            "elapsed_s": 16.647999999999996,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.07137042504044908,
+            "truth_goal_heading_error_rad": 0.1832564134290111,
+            "estimated_goal_position_error_m": 0.10854333459804735,
+            "estimated_goal_heading_error_rad": 0.16667724019977959
+          },
+          {
+            "name": "dispatch",
+            "outcome": "succeeded",
+            "elapsed_s": 20.476,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.0919405805669509,
+            "truth_goal_heading_error_rad": 0.1819783169393041,
+            "estimated_goal_position_error_m": 0.015583319087211205,
+            "estimated_goal_heading_error_rad": 0.18131205614020485
+          },
+          {
+            "name": "home",
+            "outcome": "succeeded",
+            "elapsed_s": 15.968000000000004,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.09996255037918574,
+            "truth_goal_heading_error_rad": 0.1609618892832263,
+            "estimated_goal_position_error_m": 0.03577446808787211,
+            "estimated_goal_heading_error_rad": 0.17227330195129845
+          }
+        ],
+        "valid": true,
+        "success": true,
+        "travel_time_s": 73.56,
+        "path_length_m": 28.760690626278766,
+        "truth_samples": 682,
+        "matched_samples": 682,
+        "localization_coverage": 1.0,
+        "position_rmse_m": 0.10178220186259825,
+        "heading_rmse_rad": 0.018997692761827667,
+        "collision_count": 0,
+        "truth_max_gap_s": 0.10800000000000409,
+        "path_valid": true,
+        "localization_valid": true
+      },
+      "sha256": "6f949f2060385ea15b4e109cad71800bfd05a85548e4181c03f168791051462d"
+    },
+    {
+      "episode": "baseline_seed55",
+      "result": {
+        "schema_version": 1,
+        "mission": {
+          "schema_version": 1,
+          "mission_id": "perimeter_deliveries_v1",
+          "map_origin_world": [
+            -4.0,
+            -3.0,
+            0.0
+          ],
+          "initial_pose_map": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "goal_timeout_s": 120.0,
+          "position_tolerance_m": 0.25,
+          "heading_tolerance_rad": 0.25,
+          "goals": [
+            {
+              "name": "receiving",
+              "pose": [
+                8.0,
+                0.0,
+                1.57079632679
+              ]
+            },
+            {
+              "name": "packing",
+              "pose": [
+                8.0,
+                6.0,
+                3.14159265359
+              ]
+            },
+            {
+              "name": "dispatch",
+              "pose": [
+                0.0,
+                6.0,
+                -1.57079632679
+              ]
+            },
+            {
+              "name": "home",
+              "pose": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          ]
+        },
+        "goals": [
+          {
+            "name": "receiving",
+            "outcome": "succeeded",
+            "elapsed_s": 20.5,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.18473724389340862,
+            "truth_goal_heading_error_rad": 0.170065874826149,
+            "estimated_goal_position_error_m": 0.060905053824123735,
+            "estimated_goal_heading_error_rad": 0.1706029635633688
+          },
+          {
+            "name": "packing",
+            "outcome": "succeeded",
+            "elapsed_s": 16.3,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.07533132817439707,
+            "truth_goal_heading_error_rad": 0.20668660889780543,
+            "estimated_goal_position_error_m": 0.10315769647964733,
+            "estimated_goal_heading_error_rad": 0.18579440751642995
+          },
+          {
+            "name": "dispatch",
+            "outcome": "succeeded",
+            "elapsed_s": 20.351999999999997,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.04616786962147607,
+            "truth_goal_heading_error_rad": 0.1801536789206848,
+            "estimated_goal_position_error_m": 0.09597398196469009,
+            "estimated_goal_heading_error_rad": 0.1804517242174284
+          },
+          {
+            "name": "home",
+            "outcome": "succeeded",
+            "elapsed_s": 15.952000000000005,
+            "nav2_status": 4,
+            "nav2_error_code": 0,
+            "nav2_error_message": "",
+            "truth_goal_position_error_m": 0.08946683468564852,
+            "truth_goal_heading_error_rad": 0.18254666948470624,
+            "estimated_goal_position_error_m": 0.04830609798929627,
+            "estimated_goal_heading_error_rad": 0.1835078433217039
+          }
+        ],
+        "valid": true,
+        "success": true,
+        "travel_time_s": 73.12,
+        "path_length_m": 28.677794084844777,
+        "truth_samples": 677,
+        "matched_samples": 677,
+        "localization_coverage": 1.0,
+        "position_rmse_m": 0.10806433877751609,
+        "heading_rmse_rad": 0.014843169532418266,
+        "collision_count": 0,
+        "truth_max_gap_s": 0.10800000000000409,
+        "path_valid": true,
+        "localization_valid": true
+      },
+      "sha256": "5a33d859e4ec6a2c5e1852bf76a60c4122cd4cb633e7df691c6a62e8c2ea5947"
+    }
+  ]
+}

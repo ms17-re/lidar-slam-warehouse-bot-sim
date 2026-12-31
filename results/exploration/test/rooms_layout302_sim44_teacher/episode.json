@@ -1,0 +1,9 @@
+{
+  "id": "rooms_layout302_sim44_teacher",
+  "split": "test",
+  "family": "rooms",
+  "layout_seed": 302,
+  "simulation_seed": 44,
+  "policy": "teacher",
+  "ros_domain_id": 60
+}

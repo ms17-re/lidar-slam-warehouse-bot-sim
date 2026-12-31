@@ -1,0 +1,58 @@
+[
+    {
+        "episode":  "train/aisles_layout101_sim11_teacher",
+        "source":  "artifacts/exploration_study_001/train/aisles_layout101_sim11_teacher/launch.log",
+        "source_sha256":  "686f39d396ba728dc6f83cf5ab273e5dae929aa23ba11cd8303db1fd71f7a11b",
+        "excerpts":  [
+                         {
+                             "line":  352,
+                             "text":  "[controller_server-6] [ERROR] [1798603431.681770635] [controller_server]: Failed to make progress"
+                         },
+                         {
+                             "line":  444,
+                             "text":  "[controller_server-6] [ERROR] [1798603477.477489329] [controller_server]: Resulting plan has 0 poses in it."
+                         }
+                     ]
+    },
+    {
+        "episode":  "train/aisles_layout103_sim11_teacher",
+        "source":  "artifacts/exploration_study_001/train/aisles_layout103_sim11_teacher/launch.log",
+        "source_sha256":  "4d6c9830289634db84f497503572262acaf9c3bd560b5e01ae431146ecec833c",
+        "excerpts":  [
+                         {
+                             "line":  388,
+                             "text":  "[controller_server-6] [ERROR] [1798603725.230429235] [controller_server]: Resulting plan has 0 poses in it."
+                         }
+                     ]
+    },
+    {
+        "episode":  "test/rooms_layout302_sim44_learned",
+        "source":  "artifacts/exploration_study_001/test/rooms_layout302_sim44_learned/launch.log",
+        "source_sha256":  "f2006396ee53c215eefdbf6171a60c89d0c69cd9e57b7b8eac3df19f1c0f4c32",
+        "excerpts":  [
+                         {
+                             "line":  333,
+                             "text":  "[controller_server-6] [ERROR] [1798605724.373559898] [controller_server]: Failed to make progress"
+                         },
+                         {
+                             "line":  375,
+                             "text":  "[controller_server-6] [ERROR] [1798605753.596930112] [controller_server]: Failed to make progress"
+                         },
+                         {
+                             "line":  391,
+                             "text":  "[controller_server-6] [ERROR] [1798605763.803528404] [controller_server]: Failed to make progress"
+                         }
+                     ]
+    },
+    {
+        "episode":  "test/rooms_layout303_sim44_learned",
+        "source":  "artifacts/exploration_study_001/test/rooms_layout303_sim44_learned/launch.log",
+        "source_sha256":  "badcf3524bc119dd9d4ed151f41cd2cf6e07303ee70e3360e2cbbcac9d9e861c",
+        "excerpts":  [
+                         {
+                             "line":  382,
+                             "text":  "[controller_server-6] [ERROR] [1798606414.368753507] [controller_server]: Failed to make progress"
+                         }
+                     ]
+    }
+]

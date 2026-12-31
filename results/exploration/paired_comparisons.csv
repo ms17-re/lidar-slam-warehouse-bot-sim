@@ -1,0 +1,7 @@
+family,layout_seed,simulation_seed,learned_minus_teacher_coverage,teacher_minus_nearest_coverage
+rooms,301,33,0.0,0.0
+rooms,301,44,0.0,0.0
+rooms,302,33,0.0,0.0
+rooms,302,44,0.0,0.0
+rooms,303,33,0.0,0.0
+rooms,303,44,0.0,0.0

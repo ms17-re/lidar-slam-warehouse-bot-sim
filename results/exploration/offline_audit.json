@@ -1,0 +1,17 @@
+{
+  "parameter_count": 897,
+  "training_decisions": 43,
+  "validation_decisions": 12,
+  "training_multicandidate_decisions": 38,
+  "validation_correct": 10,
+  "validation_accuracy": 0.8333333333333334,
+  "validation_multicandidate_correct": 9,
+  "validation_multicandidate_count": 11,
+  "validation_multicandidate_accuracy": 0.8181818181818182,
+  "training_no_label_records": 47,
+  "validation_no_label_records": 7,
+  "normalizer_check": "Training feasible candidates only; verified against raw records",
+  "permutation_checks": 120,
+  "permutation_checks_passed": true,
+  "warning": "This is a small pilot dataset; offline accuracy is not exploration success."
+}

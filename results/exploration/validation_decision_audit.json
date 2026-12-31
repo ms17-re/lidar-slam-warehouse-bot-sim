@@ -1,0 +1,36 @@
+[
+  {
+    "episode": "alcoves_layout201_sim22_teacher",
+    "split": "validation",
+    "policy": "teacher",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 6
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 6
+    }
+  },
+  {
+    "episode": "alcoves_layout202_sim22_teacher",
+    "split": "validation",
+    "policy": "teacher",
+    "decisions": 6,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "canceled": 2,
+      "succeeded": 4
+    },
+    "cancellations": {
+      "replan": 1,
+      "budget": 1
+    },
+    "nav2_error_codes": {
+      "0": 6
+    }
+  }
+]

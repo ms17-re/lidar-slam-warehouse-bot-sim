@@ -1,0 +1,455 @@
+{
+  "original_map_registered_world_and_robot_unchanged": true,
+  "frozen_runtime_modules": {
+    "frontiers": true,
+    "explorer": true,
+    "goal_state": true,
+    "learning": true,
+    "ros_support": true,
+    "layouts": true,
+    "coverage": true,
+    "evaluator": true,
+    "campaign": true
+  },
+  "expected_attempts": 18,
+  "recorded_attempts": 18,
+  "valid": 18,
+  "matched_conditions": 6,
+  "identical_assets_across_policies": true,
+  "recording_checks_passed": true,
+  "recording_scope": "Valid episodes; infrastructure-invalid attempts retained separately",
+  "recordings": [
+    {
+      "episode": "rooms_layout301_sim33_nearest",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 21,
+        "/tf_static": 1,
+        "/scan": 433,
+        "/map": 44,
+        "/cmd_vel": 1426,
+        "/odom": 2413,
+        "/benchmark/ground_truth": 2418,
+        "/tf": 7990,
+        "/navigate_to_pose/_action/status": 12,
+        "/clock": 21794,
+        "/benchmark/contacts": 87216
+      },
+      "files_sha256": {
+        "bag_0.mcap": "3f35996a86ebe41069e1c3fbd4735d22bf9031107b06798fedbb15b593bcc87f",
+        "metadata.yaml": "541440bbe0d422ae489ee98c00ac165efe1b04173b1fc45aa1953b02a2f39931"
+      }
+    },
+    {
+      "episode": "rooms_layout301_sim33_teacher",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 19,
+        "/tf_static": 1,
+        "/scan": 381,
+        "/map": 39,
+        "/cmd_vel": 1202,
+        "/odom": 2121,
+        "/benchmark/ground_truth": 2125,
+        "/tf": 7001,
+        "/navigate_to_pose/_action/status": 10,
+        "/clock": 19194,
+        "/benchmark/contacts": 76816
+      },
+      "files_sha256": {
+        "bag_0.mcap": "50057f322b4e325eb387257d73cc035bb9c76f1028919537a84463458315bea2",
+        "metadata.yaml": "4cef49a45811737722289c7e6ba805c9b276dd2ef24e8ee68f5d520c8c58933a"
+      }
+    },
+    {
+      "episode": "rooms_layout301_sim33_learned",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 19,
+        "/tf_static": 1,
+        "/scan": 424,
+        "/map": 43,
+        "/cmd_vel": 1376,
+        "/odom": 2361,
+        "/benchmark/ground_truth": 2364,
+        "/tf": 7806,
+        "/navigate_to_pose/_action/status": 10,
+        "/clock": 21317,
+        "/benchmark/contacts": 85236
+      },
+      "files_sha256": {
+        "bag_0.mcap": "56f16dedc6156bf17ddb3d75ba3609e78a34ef87e324d44a4817eacd9906206c",
+        "metadata.yaml": "57f792fdc2aa78d2263f60dc6f82b70932d6921c6b3ff6028cfada70c5659bcb"
+      }
+    },
+    {
+      "episode": "rooms_layout301_sim44_nearest",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 21,
+        "/map": 45,
+        "/tf_static": 1,
+        "/cmd_vel": 1468,
+        "/scan": 451,
+        "/odom": 2505,
+        "/benchmark/ground_truth": 2509,
+        "/navigate_to_pose/_action/status": 12,
+        "/tf": 8164,
+        "/clock": 22615,
+        "/benchmark/contacts": 90492
+      },
+      "files_sha256": {
+        "bag_0.mcap": "585169bf330f396a561eecc862ab84f410df06ca013dd5f53fddd7dfc31860bb",
+        "metadata.yaml": "61c715c788ece308ad26275eac17698f79a9ac94cbf50bf18935131ffd6dce15"
+      }
+    },
+    {
+      "episode": "rooms_layout301_sim44_teacher",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/map": 39,
+        "/exploration/events": 19,
+        "/tf_static": 1,
+        "/scan": 381,
+        "/cmd_vel": 1192,
+        "/odom": 2123,
+        "/benchmark/ground_truth": 2126,
+        "/tf": 7004,
+        "/navigate_to_pose/_action/status": 10,
+        "/clock": 19173,
+        "/benchmark/contacts": 76732
+      },
+      "files_sha256": {
+        "bag_0.mcap": "b7fa6dbebf53f8aa712bd7d5ba84ca669fea1432932ea8a8c96fac0c1c3edaa6",
+        "metadata.yaml": "f2850ed6551b6ab0f980e3e811cbf3f7c187aa156e6b5338b53847c27a882e36"
+      }
+    },
+    {
+      "episode": "rooms_layout301_sim44_learned",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 19,
+        "/tf_static": 1,
+        "/scan": 334,
+        "/map": 34,
+        "/cmd_vel": 959,
+        "/odom": 1856,
+        "/benchmark/ground_truth": 1863,
+        "/tf": 6136,
+        "/navigate_to_pose/_action/status": 10,
+        "/clock": 16804,
+        "/benchmark/contacts": 67252
+      },
+      "files_sha256": {
+        "bag_0.mcap": "4efeadcd49fddc16550b79bb332f5695df5541d1582d7f182b2126a24bdef8c0",
+        "metadata.yaml": "34c25b5d469e2a36777a8a2ed21e67b8d25454923735d820f6c2f8f054a7832b"
+      }
+    },
+    {
+      "episode": "rooms_layout302_sim33_nearest",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 23,
+        "/tf_static": 1,
+        "/scan": 570,
+        "/map": 58,
+        "/cmd_vel": 1938,
+        "/odom": 3167,
+        "/benchmark/ground_truth": 3171,
+        "/navigate_to_pose/_action/status": 14,
+        "/tf": 10434,
+        "/clock": 28560,
+        "/benchmark/contacts": 114273
+      },
+      "files_sha256": {
+        "bag_0.mcap": "32f0df2a6909e4eb756cc7685570d161181190abd5ae4ca608e4881e7871c557",
+        "metadata.yaml": "68da1bac0d94516f33bed2e58adf710ca005cc9750093b0c779704bb4d59108e"
+      }
+    },
+    {
+      "episode": "rooms_layout302_sim33_teacher",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 21,
+        "/tf_static": 1,
+        "/scan": 454,
+        "/map": 47,
+        "/cmd_vel": 1510,
+        "/odom": 2529,
+        "/benchmark/ground_truth": 2534,
+        "/tf": 8365,
+        "/navigate_to_pose/_action/status": 12,
+        "/clock": 22861,
+        "/benchmark/contacts": 91492
+      },
+      "files_sha256": {
+        "bag_0.mcap": "5860e84fe5464f1788634c44af4743e1a318bce7919a3ff57f7f4db98f7ef708",
+        "metadata.yaml": "b9bcab1744d1d8fccb0278f494734ccb819d3230c9f294ac73d41502b524853f"
+      }
+    },
+    {
+      "episode": "rooms_layout302_sim33_learned",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 21,
+        "/map": 43,
+        "/tf_static": 1,
+        "/scan": 418,
+        "/cmd_vel": 1340,
+        "/odom": 2324,
+        "/benchmark/ground_truth": 2327,
+        "/tf": 7683,
+        "/navigate_to_pose/_action/status": 12,
+        "/clock": 20994,
+        "/benchmark/contacts": 84044
+      },
+      "files_sha256": {
+        "bag_0.mcap": "0fca4d951062313c7a137f2bfcd09d3e10fac822eeafb1d1ff36fd5e9457c7b6",
+        "metadata.yaml": "d124674525eebc2c2390dc83818dd3635f0102bdd6fdad93607b11ef036b4c01"
+      }
+    },
+    {
+      "episode": "rooms_layout302_sim44_nearest",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 23,
+        "/tf_static": 1,
+        "/map": 60,
+        "/scan": 597,
+        "/cmd_vel": 2037,
+        "/odom": 3320,
+        "/benchmark/ground_truth": 3323,
+        "/navigate_to_pose/_action/status": 14,
+        "/tf": 10969,
+        "/clock": 29938,
+        "/benchmark/contacts": 119647
+      },
+      "files_sha256": {
+        "bag_0.mcap": "263fba25730298bc42d6572b63bbb79277dfe19f19b0d47a428a55598ab11809",
+        "metadata.yaml": "e7d94b2c4c6e9023aa771bc5084619aabd2f22fa27e8af38f42d18c962eaacec"
+      }
+    },
+    {
+      "episode": "rooms_layout302_sim44_teacher",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 19,
+        "/tf_static": 1,
+        "/scan": 389,
+        "/map": 40,
+        "/cmd_vel": 1197,
+        "/odom": 2165,
+        "/benchmark/ground_truth": 2168,
+        "/tf": 7157,
+        "/navigate_to_pose/_action/status": 10,
+        "/clock": 19554,
+        "/benchmark/contacts": 78256
+      },
+      "files_sha256": {
+        "bag_0.mcap": "224839455f180392cd393ebeff43c2687b9269298f159a42e0a3a3869829f67e",
+        "metadata.yaml": "0f0238ba694509a53b5b1439a9bbaa7dc794acca65268718ed4f9dd2dd7b7214"
+      }
+    },
+    {
+      "episode": "rooms_layout302_sim44_learned",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 21,
+        "/tf_static": 1,
+        "/scan": 575,
+        "/map": 58,
+        "/cmd_vel": 1973,
+        "/odom": 3200,
+        "/benchmark/ground_truth": 3204,
+        "/tf": 10573,
+        "/navigate_to_pose/_action/status": 14,
+        "/clock": 28869,
+        "/benchmark/contacts": 115508
+      },
+      "files_sha256": {
+        "bag_0.mcap": "062b7100def3c39fc57b4aad61b8479b8ae4a8d1770d08beaeb7ae4404a6d179",
+        "metadata.yaml": "3c1808885b630499b4990d6f3b21045670e60d6557f222a90a50f2493e36a4a7"
+      }
+    },
+    {
+      "episode": "rooms_layout303_sim33_nearest",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 21,
+        "/map": 48,
+        "/tf_static": 1,
+        "/scan": 471,
+        "/cmd_vel": 1552,
+        "/odom": 2620,
+        "/benchmark/ground_truth": 2624,
+        "/navigate_to_pose/_action/status": 12,
+        "/tf": 8662,
+        "/clock": 23650,
+        "/benchmark/contacts": 94566
+      },
+      "files_sha256": {
+        "bag_0.mcap": "81ab4a9d937405be30f703439d6b2fd3cfdae8b99b76a96bd729f652e71da3b9",
+        "metadata.yaml": "050eeb43f0b4e9bb4e3d04fa9136b3bbe44164616a5917df8b70e580bf38ce1d"
+      }
+    },
+    {
+      "episode": "rooms_layout303_sim33_teacher",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 19,
+        "/cmd_vel": 910,
+        "/tf_static": 1,
+        "/scan": 302,
+        "/map": 32,
+        "/odom": 1681,
+        "/benchmark/ground_truth": 1685,
+        "/navigate_to_pose/_action/status": 10,
+        "/tf": 5563,
+        "/clock": 15204,
+        "/benchmark/contacts": 60884
+      },
+      "files_sha256": {
+        "bag_0.mcap": "5fcf983a8a570570b52386221ee58346a31cd4a13cbc7b8bac9bc0a0f25220ec",
+        "metadata.yaml": "f47ba69a103ab750ac33ccd03c8c1099f25d15872aa8b2fbffa786ffa8ecc9ef"
+      }
+    },
+    {
+      "episode": "rooms_layout303_sim33_learned",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 21,
+        "/tf_static": 1,
+        "/scan": 484,
+        "/map": 49,
+        "/cmd_vel": 1617,
+        "/odom": 2689,
+        "/benchmark/ground_truth": 2693,
+        "/tf": 8862,
+        "/navigate_to_pose/_action/status": 12,
+        "/clock": 24276,
+        "/benchmark/contacts": 97141
+      },
+      "files_sha256": {
+        "bag_0.mcap": "25566c2d9e9e48dad5127af960c4391d65cc3319c7b800bb983e9b483190a278",
+        "metadata.yaml": "1247f62e490a1eff5dd16a3cc8af8ea71cf21ed72121bafdeb44d75d38eee18c"
+      }
+    },
+    {
+      "episode": "rooms_layout303_sim44_nearest",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 21,
+        "/tf_static": 1,
+        "/scan": 510,
+        "/map": 52,
+        "/cmd_vel": 1693,
+        "/odom": 2837,
+        "/benchmark/ground_truth": 2840,
+        "/navigate_to_pose/_action/status": 12,
+        "/tf": 9374,
+        "/clock": 25585,
+        "/benchmark/contacts": 102371
+      },
+      "files_sha256": {
+        "bag_0.mcap": "d2f9f3b70a2250d559af2bc259fe2b61bd0a91828d27d0dded6add3e52ee8c5b",
+        "metadata.yaml": "8eb011af4c5e6574e3003639335d5a745c1b97422d6e2c88aad1726b2cc95858"
+      }
+    },
+    {
+      "episode": "rooms_layout303_sim44_teacher",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 19,
+        "/tf_static": 1,
+        "/scan": 343,
+        "/map": 35,
+        "/cmd_vel": 1040,
+        "/odom": 1914,
+        "/benchmark/ground_truth": 1918,
+        "/tf": 6332,
+        "/navigate_to_pose/_action/status": 10,
+        "/clock": 17288,
+        "/benchmark/contacts": 69184
+      },
+      "files_sha256": {
+        "bag_0.mcap": "42d0cb822d5a2b3b99751a56af5ff0a1cf4fd333562824d6c7ace63679b331a4",
+        "metadata.yaml": "5a9d9d0ec48422b8a329900e17d79ce777e35a7305f5d8989bb9fb2b5a8a17ee"
+      }
+    },
+    {
+      "episode": "rooms_layout303_sim44_learned",
+      "passed": true,
+      "missing_topics": [],
+      "episode_start_events": 1,
+      "episode_end_events": 1,
+      "message_counts": {
+        "/exploration/events": 19,
+        "/tf_static": 1,
+        "/scan": 539,
+        "/map": 55,
+        "/cmd_vel": 1829,
+        "/odom": 2998,
+        "/benchmark/ground_truth": 3002,
+        "/navigate_to_pose/_action/status": 12,
+        "/tf": 9912,
+        "/clock": 27046,
+        "/benchmark/contacts": 108214
+      },
+      "files_sha256": {
+        "bag_0.mcap": "5b381e3d07a3d529ce134d7c34569ba212e4e979ccc8e468d7900accc6aa90b1",
+        "metadata.yaml": "88fff87393823331744ae70c6c3580af14582e10bfd0e6de6a5ce8207a952f0a"
+      }
+    }
+  ]
+}

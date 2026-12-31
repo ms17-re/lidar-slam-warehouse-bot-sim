@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "development": {
+    "families": [
+      "aisles"
+    ],
+    "layout_seeds": [
+      100
+    ],
+    "simulation_seeds": [
+      11
+    ]
+  },
+  "train": {
+    "families": [
+      "aisles",
+      "staggered"
+    ],
+    "layout_seeds": [
+      101,
+      102,
+      103
+    ],
+    "simulation_seeds": [
+      11
+    ]
+  },
+  "validation": {
+    "families": [
+      "alcoves"
+    ],
+    "layout_seeds": [
+      201,
+      202
+    ],
+    "simulation_seeds": [
+      22
+    ]
+  },
+  "test": {
+    "families": [
+      "rooms"
+    ],
+    "layout_seeds": [
+      301,
+      302,
+      303
+    ],
+    "simulation_seeds": [
+      33,
+      44
+    ]
+  }
+}

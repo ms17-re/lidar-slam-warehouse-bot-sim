@@ -1,0 +1,279 @@
+[
+  {
+    "episode": "rooms_layout301_sim33_learned",
+    "split": "test",
+    "policy": "learned",
+    "decisions": 12,
+    "labeled_decisions": 5,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 5
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 5
+    }
+  },
+  {
+    "episode": "rooms_layout301_sim33_nearest",
+    "split": "test",
+    "policy": "nearest",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 6
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 6
+    }
+  },
+  {
+    "episode": "rooms_layout301_sim33_teacher",
+    "split": "test",
+    "policy": "teacher",
+    "decisions": 12,
+    "labeled_decisions": 5,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 5
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 5
+    }
+  },
+  {
+    "episode": "rooms_layout301_sim44_learned",
+    "split": "test",
+    "policy": "learned",
+    "decisions": 12,
+    "labeled_decisions": 5,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 5
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 5
+    }
+  },
+  {
+    "episode": "rooms_layout301_sim44_nearest",
+    "split": "test",
+    "policy": "nearest",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 6
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 6
+    }
+  },
+  {
+    "episode": "rooms_layout301_sim44_teacher",
+    "split": "test",
+    "policy": "teacher",
+    "decisions": 12,
+    "labeled_decisions": 5,
+    "multicandidate_decisions": 4,
+    "outcomes": {
+      "succeeded": 5
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 5
+    }
+  },
+  {
+    "episode": "rooms_layout302_sim33_learned",
+    "split": "test",
+    "policy": "learned",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 6
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 6
+    }
+  },
+  {
+    "episode": "rooms_layout302_sim33_nearest",
+    "split": "test",
+    "policy": "nearest",
+    "decisions": 14,
+    "labeled_decisions": 7,
+    "multicandidate_decisions": 7,
+    "outcomes": {
+      "succeeded": 7
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 7
+    }
+  },
+  {
+    "episode": "rooms_layout302_sim33_teacher",
+    "split": "test",
+    "policy": "teacher",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 6
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 6
+    }
+  },
+  {
+    "episode": "rooms_layout302_sim44_learned",
+    "split": "test",
+    "policy": "learned",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 4,
+      "canceled": 2
+    },
+    "cancellations": {
+      "replan": 2
+    },
+    "nav2_error_codes": {
+      "0": 5,
+      "105": 1
+    }
+  },
+  {
+    "episode": "rooms_layout302_sim44_nearest",
+    "split": "test",
+    "policy": "nearest",
+    "decisions": 14,
+    "labeled_decisions": 7,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 7
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 7
+    }
+  },
+  {
+    "episode": "rooms_layout302_sim44_teacher",
+    "split": "test",
+    "policy": "teacher",
+    "decisions": 12,
+    "labeled_decisions": 5,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 5
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 5
+    }
+  },
+  {
+    "episode": "rooms_layout303_sim33_learned",
+    "split": "test",
+    "policy": "learned",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 6
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 6
+    }
+  },
+  {
+    "episode": "rooms_layout303_sim33_nearest",
+    "split": "test",
+    "policy": "nearest",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 6
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 6
+    }
+  },
+  {
+    "episode": "rooms_layout303_sim33_teacher",
+    "split": "test",
+    "policy": "teacher",
+    "decisions": 12,
+    "labeled_decisions": 5,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 5
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 5
+    }
+  },
+  {
+    "episode": "rooms_layout303_sim44_learned",
+    "split": "test",
+    "policy": "learned",
+    "decisions": 12,
+    "labeled_decisions": 5,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 3,
+      "canceled": 2
+    },
+    "cancellations": {
+      "replan": 2
+    },
+    "nav2_error_codes": {
+      "0": 5
+    }
+  },
+  {
+    "episode": "rooms_layout303_sim44_nearest",
+    "split": "test",
+    "policy": "nearest",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 6
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 6
+    }
+  },
+  {
+    "episode": "rooms_layout303_sim44_teacher",
+    "split": "test",
+    "policy": "teacher",
+    "decisions": 12,
+    "labeled_decisions": 5,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 5
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 5
+    }
+  }
+]

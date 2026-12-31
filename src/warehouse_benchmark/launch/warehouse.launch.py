@@ -35,7 +35,8 @@ def build(context):
     friction = None if get('wheel_friction') == 'nominal' else float(get('wheel_friction'))
     if mode == 'mapping' and (noise != 0.01 or count != 0 or friction is not None):
         raise ValueError('Create the reference map only in nominal conditions')
-    positions = make_world(own / 'worlds/layout.json', out / 'warehouse.sdf', count, seed)
+    layout_path = Path(get('layout')).expanduser().resolve() if get('layout') else own / 'worlds/layout.json'
+    positions = make_world(layout_path, out / 'warehouse.sdf', count, seed)
     instrument_robot(sim / 'urdf/gz_waffle.sdf.xacro', out / 'robot.sdf', noise, friction)
     params = yaml.safe_load((nav / 'params/nav2_params.yaml').read_text())
 
@@ -108,7 +109,7 @@ def build(context):
 
 
 def generate_launch_description():
-    defaults = dict(mode='mapping', map='', seed='11', lidar_stddev='0.01', obstacles='0', wheel_friction='nominal',
+    defaults = dict(mode='mapping', map='', layout='', seed='11', lidar_stddev='0.01', obstacles='0', wheel_friction='nominal',
                     gui='true', rviz='true', artifact_dir=tempfile.mkdtemp(prefix='warehouse_'))
     return LaunchDescription([*[DeclareLaunchArgument(k, default_value=v) for k, v in defaults.items()],
                               OpaqueFunction(function=build)])

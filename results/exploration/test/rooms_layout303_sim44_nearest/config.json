@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "budget_s": 120,
+  "goal_timeout_s": 40,
+  "replan_interval_s": 30,
+  "approach_clearance_m": 0.32,
+  "maximum_approach_offset_m": 0.9,
+  "minimum_cluster_cells": 4,
+  "maximum_candidates": 8,
+  "gain_radius_m": 2,
+  "failure_memory_s": 90,
+  "failure_cooldown_s": 30,
+  "visit_cooldown_s": 8,
+  "memory_radius_m": 0.65,
+  "no_frontier_patience_s": 12,
+  "decision_period_s": 2,
+  "coverage_resolution_m": 0.1,
+  "evaluation_robot_radius_m": 0.25,
+  "coverage_threshold": 0.9,
+  "map_origin_world": [
+    -4,
+    -3,
+    0
+  ]
+}

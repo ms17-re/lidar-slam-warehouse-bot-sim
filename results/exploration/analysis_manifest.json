@@ -1,0 +1,12 @@
+{
+  "analysis_source_sha256": "72227108c31d17ffd953059d6e15a25b5a1d6dd814127b240403499ebd638dff",
+  "numpy_version": "1.26.4",
+  "matplotlib_version": "3.6.3",
+  "source_campaign": "/mnt/c/Users/tired/Projects/Robotics/Simulated warehout robot with LiDAR SLAM/artifacts/exploration_study_001/test",
+  "source_results_sha256": "e8fe92d52fb4b9986567fab8deaa34c8c01f14570cdf96e9ba792bb56f23f6e1",
+  "expected_episodes": 18,
+  "recorded_episodes": 18,
+  "complete_three_policy_pairs": 6,
+  "curve_rule": "Score samples at or before the fixed budget; forward fill observations and carry early terminal coverage to budget. Invalid episodes are counted separately.",
+  "video_rule": "First complete held-out triples in lexicographic layout/seed order. Recorded 1 Hz truth telemetry; no synthetic rollouts."
+}

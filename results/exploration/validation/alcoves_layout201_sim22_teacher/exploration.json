@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "policy": "teacher",
+  "stop_reason": "no_reachable_frontier",
+  "elapsed_s": 85.156,
+  "decisions": 13,
+  "goals": 6,
+  "failed_goals": 0,
+  "collision_episodes": 0,
+  "repeated_target_visits": 0
+}

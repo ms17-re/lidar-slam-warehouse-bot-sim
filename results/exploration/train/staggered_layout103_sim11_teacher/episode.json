@@ -1,0 +1,9 @@
+{
+  "id": "staggered_layout103_sim11_teacher",
+  "split": "train",
+  "family": "staggered",
+  "layout_seed": 103,
+  "simulation_seed": 11,
+  "policy": "teacher",
+  "ros_domain_id": 55
+}

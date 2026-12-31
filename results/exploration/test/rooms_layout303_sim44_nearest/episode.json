@@ -1,0 +1,9 @@
+{
+  "id": "rooms_layout303_sim44_nearest",
+  "split": "test",
+  "family": "rooms",
+  "layout_seed": 303,
+  "simulation_seed": 44,
+  "policy": "nearest",
+  "ros_domain_id": 65
+}

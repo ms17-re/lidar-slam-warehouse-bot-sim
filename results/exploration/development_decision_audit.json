@@ -1,0 +1,52 @@
+[
+  {
+    "episode": "aisles_layout100_sim11_nearest",
+    "split": "development",
+    "policy": "nearest",
+    "decisions": 19,
+    "labeled_decisions": 9,
+    "multicandidate_decisions": 9,
+    "outcomes": {
+      "succeeded": 8,
+      "canceled": 1
+    },
+    "cancellations": {
+      "target_invalidated": 1
+    },
+    "nav2_error_codes": {
+      "0": 9
+    },
+    "last_grid_robot_cell": {
+      "row": 67,
+      "col": 183,
+      "value": 0,
+      "clearance_m": 0.3041381310469222,
+      "matches_decision_grid": true
+    }
+  },
+  {
+    "episode": "aisles_layout100_sim11_teacher",
+    "split": "development",
+    "policy": "teacher",
+    "decisions": 13,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 5,
+      "canceled": 1
+    },
+    "cancellations": {
+      "replan": 1
+    },
+    "nav2_error_codes": {
+      "0": 6
+    },
+    "last_grid_robot_cell": {
+      "row": 19,
+      "col": 128,
+      "value": 0,
+      "clearance_m": 0.800000011920929,
+      "matches_decision_grid": true
+    }
+  }
+]

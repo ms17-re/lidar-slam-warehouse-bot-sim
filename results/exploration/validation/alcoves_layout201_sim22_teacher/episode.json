@@ -1,0 +1,9 @@
+{
+  "id": "alcoves_layout201_sim22_teacher",
+  "split": "validation",
+  "family": "alcoves",
+  "layout_seed": 201,
+  "simulation_seed": 22,
+  "policy": "teacher",
+  "ros_domain_id": 50
+}

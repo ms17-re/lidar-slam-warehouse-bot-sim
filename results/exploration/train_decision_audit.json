@@ -1,0 +1,110 @@
+[
+  {
+    "episode": "aisles_layout101_sim11_teacher",
+    "split": "train",
+    "policy": "teacher",
+    "decisions": 23,
+    "labeled_decisions": 7,
+    "multicandidate_decisions": 5,
+    "outcomes": {
+      "succeeded": 5,
+      "canceled": 1,
+      "aborted": 1
+    },
+    "cancellations": {
+      "replan": 1
+    },
+    "nav2_error_codes": {
+      "0": 6,
+      "103": 1
+    }
+  },
+  {
+    "episode": "aisles_layout102_sim11_teacher",
+    "split": "train",
+    "policy": "teacher",
+    "decisions": 7,
+    "labeled_decisions": 7,
+    "multicandidate_decisions": 7,
+    "outcomes": {
+      "canceled": 3,
+      "succeeded": 4
+    },
+    "cancellations": {
+      "replan": 2,
+      "budget": 1
+    },
+    "nav2_error_codes": {
+      "0": 7
+    }
+  },
+  {
+    "episode": "aisles_layout103_sim11_teacher",
+    "split": "train",
+    "policy": "teacher",
+    "decisions": 22,
+    "labeled_decisions": 6,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 5,
+      "aborted": 1
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 5,
+      "103": 1
+    }
+  },
+  {
+    "episode": "staggered_layout101_sim11_teacher",
+    "split": "train",
+    "policy": "teacher",
+    "decisions": 8,
+    "labeled_decisions": 8,
+    "multicandidate_decisions": 7,
+    "outcomes": {
+      "succeeded": 5,
+      "canceled": 3
+    },
+    "cancellations": {
+      "replan": 2,
+      "budget": 1
+    },
+    "nav2_error_codes": {
+      "0": 8
+    }
+  },
+  {
+    "episode": "staggered_layout102_sim11_teacher",
+    "split": "train",
+    "policy": "teacher",
+    "decisions": 14,
+    "labeled_decisions": 7,
+    "multicandidate_decisions": 6,
+    "outcomes": {
+      "succeeded": 7
+    },
+    "cancellations": {},
+    "nav2_error_codes": {
+      "0": 7
+    }
+  },
+  {
+    "episode": "staggered_layout103_sim11_teacher",
+    "split": "train",
+    "policy": "teacher",
+    "decisions": 16,
+    "labeled_decisions": 8,
+    "multicandidate_decisions": 7,
+    "outcomes": {
+      "succeeded": 7,
+      "canceled": 1
+    },
+    "cancellations": {
+      "replan": 1
+    },
+    "nav2_error_codes": {
+      "0": 8
+    }
+  }
+]

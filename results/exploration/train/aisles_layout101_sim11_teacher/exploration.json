@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "policy": "teacher",
+  "stop_reason": "no_safe_robot_cell",
+  "elapsed_s": 109.212,
+  "decisions": 23,
+  "goals": 7,
+  "failed_goals": 2,
+  "collision_episodes": 0,
+  "repeated_target_visits": 0
+}

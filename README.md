@@ -27,6 +27,25 @@ flowchart LR
 
 Ground truth is evaluation-only. The frame chain is `map -> odom -> base_footprint -> base_link -> base_scan`: wheel odometry tracks motion, while localization corrects drift.
 
+## Autonomous exploration with imitation learning
+
+An extension replaces fixed delivery goals with **frontier selection**: the robot chooses safe boundaries between observed free space and unknown space. Nearest-frontier and information-gain heuristics provide classical baselines; a small CPU-trained model learns to score the same candidates from teacher demonstrations. Nav2 handles planning and control throughout.
+
+Training, validation and test partitions separate warehouse families and layout-generation seeds. A separate evaluator measures reachable-area coverage using simulator truth; the policies receive only observed maps, estimated state and action outcomes.
+
+Exploration runs SLAM online while Nav2 plans and controls motion. The 897-parameter CPU model was trained on 43 teacher decisions. On three held-out layouts and two seeds per policy:
+
+| Selector | Mean time to 90% coverage |
+|---|---:|
+| Nearest frontier | 37.4 sim s |
+| Information-gain teacher | 25.3 sim s |
+| Behavior cloning | 34.7 sim s |
+
+All 18 episodes reached full reachable-area coverage without collisions. The learned policy had four replanning cancellations and was slower than its teacher. This is a small simulation pilot, not evidence of general superiority.
+
+[Architecture and workflows](docs/EXPLORATION.md) · [Measured findings and videos](results/exploration/README.md)
+
+
 ## What the experiments revealed
 
 **More obstacles increased delivery time.** All 24 valid noise/density missions completed without collisions; one of 25 attempts was an invalid startup. Six crates, absent from the saved map, increased mean route time from **73.239 to 80.015 simulation seconds (+9.3%)** and path length by **0.350 m**. Increased LiDAR noise caused no navigation failure in these valid runs.
@@ -61,6 +80,6 @@ See the [run guide](docs/RUNNING.md) for mapping/navigation and the [protocol](d
 
 ## Scope
 
-Custom work covers the warehouse, integration, fault injection and evaluation framework. SLAM, AMCL and navigation algorithms come from [upstream packages](ATTRIBUTION.md).
+Custom work covers the warehouse, integration, fault injection, frontier selection, behavior cloning and evaluation framework. SLAM, AMCL and navigation algorithms come from [upstream packages](ATTRIBUTION.md).
 
 Five trials per condition and simplified physics limit generalization. Physical-robot performance is untested. [Validation](docs/VALIDATION.md)
