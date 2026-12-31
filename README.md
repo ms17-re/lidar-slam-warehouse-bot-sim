@@ -43,6 +43,16 @@ Exploration runs SLAM online while Nav2 plans and controls motion. The 897-param
 
 All 18 episodes reached full reachable-area coverage without collisions. The learned policy had four replanning cancellations and was slower than its teacher. This is a small simulation pilot, not evidence of general superiority.
 
+**Layout 301, simulation seed 33**
+
+![Nearest, teacher and learned exploration: layout 301, seed 33](results/exploration/gifs/exploration_layout301_sim33.gif)
+
+**Layout 301, simulation seed 44**
+
+![Nearest, teacher and learned exploration: layout 301, seed 44](results/exploration/gifs/exploration_layout301_sim44.gif)
+
+*Recorded map/trajectory replays at 4x simulation time. Left to right: nearest, teacher, learned. Stars mark active targets. These are telemetry replays, not Gazebo screen recordings.*
+
 [Architecture and workflows](docs/EXPLORATION.md) · [Measured findings and videos](results/exploration/README.md)
 
 

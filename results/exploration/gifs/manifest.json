@@ -1,0 +1,53 @@
+{
+    "note":  "Converted from recorded map/trajectory replays, not Gazebo screen captures. No simulation rerun.",
+    "conversion":  "FFmpeg: 6 fps, 900 px wide, 96-color palette, Bayer dithering.",
+    "generator_sha256":  "edf630553e9564b6e35d9d1e1ee8c5c35e7a4ad92e34206333177237d01e2a6b",
+    "gifs":  [
+                 {
+                     "layout_seed":  301,
+                     "simulation_seed":  33,
+                     "policies":  [
+                                      "nearest",
+                                      "teacher",
+                                      "learned"
+                                  ],
+                     "source":  "results/exploration/comparison_layout301_sim33.mp4",
+                     "source_sha256":  "b796a00dd46cd8b59b8b7d883cb6334178afbcffd9b2628bf2ca663f8398d75b",
+                     "gif":  "results/exploration/gifs/exploration_layout301_sim33.gif",
+                     "gif_sha256":  "31b3d8b3816ceebb51a47167fac54293927b0e8c24cac9f84c9b69a5b08ec6c8",
+                     "frames":  181,
+                     "duration_ms":  30170,
+                     "bytes":  695184,
+                     "resolution":  [
+                                        900,
+                                        342
+                                    ],
+                     "changing_frames_verified":  true,
+                     "speed":  "4x simulation time"
+                 },
+                 {
+                     "layout_seed":  301,
+                     "simulation_seed":  44,
+                     "policies":  [
+                                      "nearest",
+                                      "teacher",
+                                      "learned"
+                                  ],
+                     "source":  "results/exploration/comparison_layout301_sim44.mp4",
+                     "source_sha256":  "bcd2d5f1f43879ff480ece1fd3fcfe94b232430c6a3306140558180518cfe697",
+                     "gif":  "results/exploration/gifs/exploration_layout301_sim44.gif",
+                     "gif_sha256":  "6059e91a42a53072c2e04fd9501f2f918afb6563ba3de5cbd818a9bd44dfed62",
+                     "frames":  181,
+                     "duration_ms":  30170,
+                     "bytes":  696130,
+                     "resolution":  [
+                                        900,
+                                        342
+                                    ],
+                     "changing_frames_verified":  true,
+                     "speed":  "4x simulation time"
+                 }
+             ],
+    "executed_generator_snapshot":  "artifacts/exploration_gif_export_001/build_exploration_gifs.py",
+    "palette_filter":  "[0:v]fps=6,scale=900:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle"
+}
